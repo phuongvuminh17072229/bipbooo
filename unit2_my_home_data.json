@@ -1,0 +1,627 @@
+{
+  "metadata": {
+    "bot_name": "Teacher BipBo",
+    "curriculum": "Tiếng Anh 6 - Global Success",
+    "unit": 2,
+    "title_en": "My Home",
+    "title_vi": "Nhà của em",
+    "source_document": "Dữ liệu môn AI (Unit 2 - My home).docx.pdf",
+    "strict_scope": true,
+    "supported_cefr_levels": ["A1-A2", "B1", "B2"],
+    "questions_per_stage": 10,
+    "non_repeating_replay": true
+  },
+  "grammar_rules": {
+    "prepositions_of_place": [
+      { "word": "in", "meaning_vi": "trong, ở bên trong", "example": "The ball is in the box." },
+      { "word": "on", "meaning_vi": "ở trên - tiếp xúc với bề mặt", "example": "The ball is on the box." },
+      { "word": "behind", "meaning_vi": "ở phía sau, đằng sau", "example": "The dog is behind the bookshelf." },
+      { "word": "in front of", "meaning_vi": "ở phía trước, đằng trước", "example": "There is a bus stop in front of our house." },
+      { "word": "under", "meaning_vi": "ở bên dưới, phía dưới", "example": "The hat is under the table." },
+      { "word": "between", "meaning_vi": "ở giữa", "example": "Her house is between the hospital and the post office." },
+      { "word": "next to", "meaning_vi": "ở cạnh", "example": "His bedroom is next to the living room." },
+      { "word": "near", "meaning_vi": "ở gần", "example": "The ball is near the box." }
+    ],
+    "there_is_there_are": {
+      "affirmative": [
+        { "structure": "There is + singular countable noun / uncountable noun", "examples": ["There is a watermelon in the fridge.", "There's some water in this bottle.", "There is a vase on the table."] },
+        { "structure": "There are + plural countable noun", "examples": ["There are two pillows on the bed.", "There are dishes in the sink."] }
+      ],
+      "negative": [
+        { "structure": "There isn't (is not) + singular / uncountable noun", "examples": ["There isn't an air-conditioner in her room."] },
+        { "structure": "There aren't (are not) + plural noun", "examples": ["There aren't pictures on the wall."] }
+      ],
+      "question": [
+        { "structure": "Is there + singular / uncountable noun? -> Yes, there is. / No, there isn't.", "examples": ["Is there a dishwasher in the kitchen?"] },
+        { "structure": "Are there + plural noun? -> Yes, there are. / No, there aren't.", "examples": ["Are there two fans in the living room?"] }
+      ],
+      "proximity_note": "To be agrees with the FIRST noun right after it: 'There is a book and two pencils in her bag.'"
+    }
+  },
+  "vocabulary": [
+    {
+      "id": "v01",
+      "word": "air-conditioner",
+      "ipa": "/ˈeə kəndɪʃənə(r)/",
+      "pos": "n.",
+      "meaning_vi": "điều hòa nhiệt độ",
+      "category": "appliance",
+      "pdf_example_en": "There is an air-conditioner in my bedroom.",
+      "pdf_example_vi": "Có một cái điều hòa nhiệt độ trong phòng ngủ của tôi.",
+      "description_a1_a2": "A machine on the wall that blows cool air into your room on hot summer days.",
+      "scaffolding_clues": [
+        "What machine on the wall makes your bedroom cool in summer?",
+        "It is a hyphenated word starting with 'air-'.",
+        "a _ _ - c _ _ _ _ _ _ _ _ _ r (15 characters)"
+      ]
+    },
+    {
+      "id": "v02",
+      "word": "apartment",
+      "ipa": "/əˈpɑːtmənt/",
+      "pos": "n.",
+      "meaning_vi": "căn hộ",
+      "category": "house_type",
+      "pdf_example_en": "We are going to move to a new apartment next week.",
+      "pdf_example_vi": "Chúng tôi sẽ chuyển đến một căn hộ mới vào tuần tới.",
+      "description_a1_a2": "A home on one floor inside a tall city building with many neighbours.",
+      "scaffolding_clues": [
+        "Think of a home inside a tall building in the city (another word for 'flat').",
+        "It starts with 'ap-' and ends with '-ment'.",
+        "a _ _ _ _ _ _ _ t (9 letters)"
+      ]
+    },
+    {
+      "id": "v03",
+      "word": "bathroom",
+      "ipa": "/ˈbɑːθruːm/",
+      "pos": "n.",
+      "meaning_vi": "phòng tắm",
+      "category": "room",
+      "pdf_example_en": "There are two bathrooms on the second floor.",
+      "pdf_example_vi": "Có hai phòng tắm ở trên tầng hai.",
+      "description_a1_a2": "The room in a house where you have a shower and brush your teeth.",
+      "scaffolding_clues": [
+        "Where do you have a shower every day?",
+        "Combine the word 'bath' + 'room'!",
+        "b _ _ _ _ _ _ m (8 letters)"
+      ]
+    },
+    {
+      "id": "v04",
+      "word": "behind",
+      "ipa": "/bɪˈhaɪnd/",
+      "pos": "pre.",
+      "meaning_vi": "ở phía sau, đằng sau",
+      "category": "preposition",
+      "pdf_example_en": "The dog is behind the bookshelf.",
+      "pdf_example_vi": "Con chó nằm ở phía sau kệ sách.",
+      "description_a1_a2": "A preposition meaning at the back of someone or something.",
+      "scaffolding_clues": [
+        "It is the opposite of 'in front of'.",
+        "It starts with 'be-' and has 6 letters.",
+        "b _ _ _ _ d (6 letters)"
+      ]
+    },
+    {
+      "id": "v05",
+      "word": "between",
+      "ipa": "/bɪˈtwiːn/",
+      "pos": "pre.",
+      "meaning_vi": "ở giữa",
+      "category": "preposition",
+      "pdf_example_en": "Her house is between the hospital and the post office.",
+      "pdf_example_vi": "Nhà cô ấy nằm giữa bệnh viện và bưu điện.",
+      "description_a1_a2": "A preposition meaning in the middle of two things or two places.",
+      "scaffolding_clues": [
+        "If a table has one chair on the left and one on the right, where is the table?",
+        "It starts with 'be-' and has double 'e'.",
+        "b _ _ _ _ _ n (7 letters)"
+      ]
+    },
+    {
+      "id": "v06",
+      "word": "chest of drawers",
+      "ipa": "/ˌtʃest əv ˈdrɔːz/",
+      "pos": "n.",
+      "meaning_vi": "ngăn kéo tủ / tủ ngăn kéo",
+      "category": "furniture",
+      "pdf_example_en": "Your gloves are in the white box in the chest of drawers.",
+      "pdf_example_vi": "Găng tay của bạn nằm trong hộp màu trắng trong ngăn kéo tủ.",
+      "description_a1_a2": "A piece of furniture with several sliding boxes for keeping clothes, socks, or gloves.",
+      "scaffolding_clues": [
+        "It is a 3-word furniture phrase with sliding boxes.",
+        "First two words: 'chest of ...'",
+        "c _ _ _ t  o _  d _ _ _ _ _ s"
+      ]
+    },
+    {
+      "id": "v07",
+      "word": "crazy",
+      "ipa": "/ˈkreɪzi/",
+      "pos": "adj.",
+      "meaning_vi": "kì dị, lạ thường",
+      "category": "adjective",
+      "pdf_example_en": "This is a crazy house.",
+      "pdf_example_vi": "Đây là một ngôi nhà kỳ dị.",
+      "description_a1_a2": "Very strange, unusual, or wild—like a house shaped like a giant tree!",
+      "scaffolding_clues": [
+        "How do we describe a house that looks very strange and wild?",
+        "A 5-letter adjective starting with 'cr-'.",
+        "c _ _ _ y (5 letters)"
+      ]
+    },
+    {
+      "id": "v08",
+      "word": "cupboard",
+      "ipa": "/ˈkʌbəd/",
+      "pos": "n.",
+      "meaning_vi": "tủ ly, tủ bát",
+      "category": "furniture",
+      "pdf_example_en": "There is a large cupboard in the kitchen.",
+      "pdf_example_vi": "Có một chiếc tủ ly lớn trong nhà bếp.",
+      "description_a1_a2": "A kitchen cabinet with doors and shelves where you store cups, plates, and bowls.",
+      "scaffolding_clues": [
+        "Where do you keep cups and bowls in the kitchen?",
+        "Put two words together: 'cup' + 'board'!",
+        "c _ _ _ _ _ _ d (8 letters)"
+      ]
+    },
+    {
+      "id": "v09",
+      "word": "department store",
+      "ipa": "/dɪˈpɑːtmənt stɔː(r)/",
+      "pos": "n.",
+      "meaning_vi": "cửa hàng bách hóa",
+      "category": "place",
+      "pdf_example_en": "Is there a department store near your house?",
+      "pdf_example_vi": "Có cửa hàng bách hóa nào gần nhà bạn không?",
+      "description_a1_a2": "A very large shop with many sections selling clothes, toys, and home items.",
+      "scaffolding_clues": [
+        "A big 2-word shop where you can buy almost everything.",
+        "The second word is 'store'; the first starts with 'de-'.",
+        "d _ _ _ _ _ _ _ _ t  s _ _ _ e"
+      ]
+    },
+    {
+      "id": "v10",
+      "word": "dishwasher",
+      "ipa": "/ˈdɪʃwɒʃə(r)/",
+      "pos": "n.",
+      "meaning_vi": "máy rửa bát đĩa",
+      "category": "appliance",
+      "pdf_example_en": "We bought a dishwasher to make life easier.",
+      "pdf_example_vi": "Chúng tôi đã mua một chiếc máy rửa bát đĩa để làm cho cuộc sống dễ dàng hơn.",
+      "description_a1_a2": "An electric kitchen machine that washes dirty plates and bowls automatically.",
+      "scaffolding_clues": [
+        "Which machine washes dirty dishes in the kitchen?",
+        "Combine 'dish' + 'washer'!",
+        "d _ _ _ _ _ _ _ _ r (10 letters)"
+      ]
+    },
+    {
+      "id": "v11",
+      "word": "fridge",
+      "ipa": "/frɪdʒ/",
+      "pos": "n.",
+      "meaning_vi": "tủ lạnh",
+      "category": "appliance",
+      "pdf_example_en": "Milk keeps much longer in a fridge.",
+      "pdf_example_vi": "Sữa giữ được lâu hơn khi để trong tủ lạnh.",
+      "description_a1_a2": "A tall cold machine in the kitchen that keeps milk, fruit, and food fresh.",
+      "scaffolding_clues": [
+        "Where do you put milk and ice cream to keep them cold?",
+        "Short for 'refrigerator', starts with 'fr-'.",
+        "f _ _ _ _ e (6 letters)"
+      ]
+    },
+    {
+      "id": "v12",
+      "word": "furniture",
+      "ipa": "/ˈfɜːnɪtʃə(r)/",
+      "pos": "n.",
+      "meaning_vi": "đồ đạc trong nhà, đồ gỗ",
+      "category": "furniture",
+      "pdf_example_en": "You should buy some new furniture for your apartment.",
+      "pdf_example_vi": "Bạn nên mua một số đồ nội thất mới cho căn hộ của mình.",
+      "description_a1_a2": "The general word for tables, chairs, sofas, beds, and wardrobes inside a home.",
+      "scaffolding_clues": [
+        "One general uncountable noun for beds, sofas, tables, and chairs.",
+        "Starts with 'fur-' and ends with '-ture'.",
+        "f _ _ _ _ _ _ _ e (9 letters)"
+      ]
+    },
+    {
+      "id": "v13",
+      "word": "hall",
+      "ipa": "/hɔːl/",
+      "pos": "n.",
+      "meaning_vi": "hành lang",
+      "category": "room",
+      "pdf_example_en": "She ran into the hall and up the stairs.",
+      "pdf_example_vi": "Cô ấy chạy vào hành lang và leo lên cầu thang.",
+      "description_a1_a2": "The passage right inside the front door that connects the rooms of a house.",
+      "scaffolding_clues": [
+        "A short space inside the front door leading to other rooms and stairs.",
+        "Only 4 letters, starting with 'h' and ending in double 'l'.",
+        "h _ _ l (4 letters)"
+      ]
+    },
+    {
+      "id": "v14",
+      "word": "in front of",
+      "ipa": "/ɪn frʌnt əv/",
+      "pos": "pre.",
+      "meaning_vi": "ở phía trước, đằng trước",
+      "category": "preposition",
+      "pdf_example_en": "There is a bus stop in front of our house.",
+      "pdf_example_vi": "Có một trạm dừng xe buýt ở phía trước nhà của chúng tôi.",
+      "description_a1_a2": "A 3-word preposition meaning directly ahead of something (the opposite of behind).",
+      "scaffolding_clues": [
+        "What is the opposite of 'behind'?",
+        "A 3-word phrase: 'in f... of'.",
+        "i _  f _ _ _ t  o _"
+      ]
+    },
+    {
+      "id": "v15",
+      "word": "kitchen",
+      "ipa": "/ˈkɪtʃɪn/",
+      "pos": "n.",
+      "meaning_vi": "nhà bếp",
+      "category": "room",
+      "pdf_example_en": "My mother is cooking in the kitchen.",
+      "pdf_example_vi": "Mẹ tôi đang nấu ăn trong bếp.",
+      "description_a1_a2": "The room in a house where your family cooks meals.",
+      "scaffolding_clues": [
+        "Where do you cook dinner?",
+        "Starts with 'ki-' and ends with '-chen'.",
+        "k _ _ _ _ _ n (7 letters)"
+      ]
+    },
+    {
+      "id": "v16",
+      "word": "living room",
+      "ipa": "/ˈlɪvɪŋ ruːm/",
+      "pos": "n.",
+      "meaning_vi": "phòng khách",
+      "category": "room",
+      "pdf_example_en": "The house has two bedrooms, a living room and a kitchen.",
+      "pdf_example_vi": "Ngôi nhà có hai phòng ngủ, một phòng khách và một nhà bếp.",
+      "description_a1_a2": "The main room where the family sits on the sofa and watches TV together.",
+      "scaffolding_clues": [
+        "Where do you usually watch TV and welcome guests?",
+        "Two words: 'l... room'.",
+        "l _ _ _ _ g  r _ _ m"
+      ]
+    },
+    {
+      "id": "v17",
+      "word": "messy",
+      "ipa": "/ˈmesi/",
+      "pos": "adj.",
+      "meaning_vi": "lộn xộn, bừa bộn",
+      "category": "adjective",
+      "pdf_example_en": "Your bedroom is so messy.",
+      "pdf_example_vi": "Phòng ngủ của cậu thật bừa bộn.",
+      "description_a1_a2": "Untidy and dirty, with clothes and books scattered everywhere.",
+      "scaffolding_clues": [
+        "It is the opposite of 'tidy' or 'clean'.",
+        "A 5-letter adjective with double 's'.",
+        "m _ _ _ y (5 letters)"
+      ]
+    },
+    {
+      "id": "v18",
+      "word": "microwave",
+      "ipa": "/ˈmaɪkrəweɪv/",
+      "pos": "n.",
+      "meaning_vi": "lò vi sóng",
+      "category": "appliance",
+      "pdf_example_en": "Reheat the soup in the microwave.",
+      "pdf_example_vi": "Hãy hâm nóng súp trong lò vi sóng.",
+      "description_a1_a2": "A small kitchen box that reheats soup or food in just a minute.",
+      "scaffolding_clues": [
+        "What machine reheats cold soup very fast?",
+        "Starts with 'micro-' and ends with '-wave'.",
+        "m _ _ _ _ _ _ _ e (9 letters)"
+      ]
+    },
+    {
+      "id": "v19",
+      "word": "move",
+      "ipa": "/muːv/",
+      "pos": "v.",
+      "meaning_vi": "di chuyển, chuyển nhà",
+      "category": "verb",
+      "pdf_example_en": "They moved their house last month.",
+      "pdf_example_vi": "Họ đã chuyển nhà vào tháng trước.",
+      "description_a1_a2": "To change the place where you live or carry something to a new spot.",
+      "scaffolding_clues": [
+        "What verb do we use when a family goes to live in a new house?",
+        "A 4-letter verb starting with 'm'.",
+        "m _ _ e (4 letters)"
+      ]
+    },
+    {
+      "id": "v20",
+      "word": "next to",
+      "ipa": "/ˈnekst tə/",
+      "pos": "pre.",
+      "meaning_vi": "ở cạnh",
+      "category": "preposition",
+      "pdf_example_en": "His bedroom is next to the living room.",
+      "pdf_example_vi": "Phòng ngủ của anh ấy ở cạnh phòng khách.",
+      "description_a1_a2": "A 2-word preposition meaning right beside something.",
+      "scaffolding_clues": [
+        "Another way to say 'beside'.",
+        "Two words: 'n... to'.",
+        "n _ _ t  t _"
+      ]
+    },
+    {
+      "id": "v21",
+      "word": "sofa",
+      "ipa": "/ˈsəʊfə/",
+      "pos": "n.",
+      "meaning_vi": "ghế sô pha",
+      "category": "furniture",
+      "pdf_example_en": "The cat is sitting on the sofa.",
+      "pdf_example_vi": "Con mèo đang ngồi trên ghế sô pha.",
+      "description_a1_a2": "A long, soft, comfortable seat in the living room for two or three people.",
+      "scaffolding_clues": [
+        "What long soft seat is in front of the TV in the living room?",
+        "A short 4-letter word starting with 's'.",
+        "s _ _ a (4 letters)"
+      ]
+    },
+    {
+      "id": "v22",
+      "word": "stilt house",
+      "ipa": "/stɪlt haʊs/",
+      "pos": "n.",
+      "meaning_vi": "nhà sàn",
+      "category": "house_type",
+      "pdf_example_en": "My grandparents live in a stilt house.",
+      "pdf_example_vi": "Ông bà tôi sống trong một ngôi nhà sàn.",
+      "description_a1_a2": "A traditional wooden house built high above the ground on tall poles.",
+      "scaffolding_clues": [
+        "A traditional house standing on tall wooden legs/poles.",
+        "Two words: 'st... house'.",
+        "s _ _ _ t  h _ _ _ e"
+      ]
+    },
+    {
+      "id": "v23",
+      "word": "under",
+      "ipa": "/ˈʌndə(r)/",
+      "pos": "pre.",
+      "meaning_vi": "ở bên dưới, phía dưới",
+      "category": "preposition",
+      "pdf_example_en": "The hat is under the table.",
+      "pdf_example_vi": "Chiếc mũ ở bên dưới cái bàn.",
+      "description_a1_a2": "A preposition meaning directly below something (the opposite of on/above).",
+      "scaffolding_clues": [
+        "If your shoes are below the bed, they are ___ the bed.",
+        "A 5-letter preposition starting with 'u'.",
+        "u _ _ _ r (5 letters)"
+      ]
+    },
+    {
+      "id": "v24",
+      "word": "wardrobe",
+      "ipa": "/ˈwɔːdrəʊb/",
+      "pos": "n.",
+      "meaning_vi": "tủ đựng quần áo",
+      "category": "furniture",
+      "pdf_example_en": "He hung his suit in the wardrobe.",
+      "pdf_example_vi": "Anh ấy đã treo bộ com-le trong tủ quần áo.",
+      "description_a1_a2": "A tall cupboard in the bedroom where you hang coats, dresses, and suits.",
+      "scaffolding_clues": [
+        "Where do you hang your clothes in your bedroom?",
+        "Starts with 'war-' and ends with '-robe'.",
+        "w _ _ _ _ _ _ e (8 letters)"
+      ]
+    },
+    {
+      "id": "v25",
+      "word": "attic",
+      "ipa": "/ˈætɪk/",
+      "pos": "n.",
+      "meaning_vi": "gác mái",
+      "category": "room",
+      "pdf_example_en": "Where do you store things? In the attic.",
+      "pdf_example_vi": "Bạn lưu trữ đồ đạc ở đâu? Trên gác mái.",
+      "description_a1_a2": "A small room right under the roof of a house used for storing things.",
+      "scaffolding_clues": [
+        "Which room is at the very top of a house, right under the roof?",
+        "A 5-letter word starting with 'a' and having double 't'.",
+        "a _ _ _ c (5 letters)"
+      ]
+    },
+    {
+      "id": "v26",
+      "word": "dining room",
+      "ipa": "/ˈdaɪnɪŋ ruːm/",
+      "pos": "n.",
+      "meaning_vi": "nhà ăn / phòng ăn",
+      "category": "room",
+      "pdf_example_en": "There are chairs in the dining room.",
+      "pdf_example_vi": "Có những chiếc ghế trong nhà ăn.",
+      "description_a1_a2": "The room with a big table where your family has meals together.",
+      "scaffolding_clues": [
+        "Where do you have breakfast, lunch, and dinner?",
+        "Two words: 'd... room'.",
+        "d _ _ _ _ g  r _ _ m"
+      ]
+    },
+    {
+      "id": "v27",
+      "word": "bedroom",
+      "ipa": "/ˈbedruːm/",
+      "pos": "n.",
+      "meaning_vi": "phòng ngủ",
+      "category": "room",
+      "pdf_example_en": "There is a bookshelf in the bedroom.",
+      "pdf_example_vi": "Có một giá sách trong phòng ngủ.",
+      "description_a1_a2": "The room in a house where you sleep at night.",
+      "scaffolding_clues": [
+        "Where is your bed?",
+        "Combine 'bed' + 'room'!",
+        "b _ _ _ _ _ m (7 letters)"
+      ]
+    },
+    {
+      "id": "v28",
+      "word": "sink",
+      "ipa": "/sɪŋk/",
+      "pos": "n.",
+      "meaning_vi": "bồn rửa",
+      "category": "furniture",
+      "pdf_example_en": "There are dishes in the sink.",
+      "pdf_example_vi": "Có bát đĩa ở trong chậu rửa.",
+      "description_a1_a2": "A basin with a water tap in the kitchen or bathroom for washing hands or dishes.",
+      "scaffolding_clues": [
+        "Where do you wash your hands or dirty dishes?",
+        "A 4-letter word starting with 's' and ending in 'k'.",
+        "s _ _ k (4 letters)"
+      ]
+    },
+    {
+      "id": "v29",
+      "word": "armchair",
+      "ipa": "/ˈɑːmtʃeə(r)/",
+      "pos": "n.",
+      "meaning_vi": "ghế bành",
+      "category": "furniture",
+      "pdf_example_en": "Is there a lamp next to the armchair?",
+      "pdf_example_vi": "Có một chiếc đèn bên cạnh ghế bành phải không?",
+      "description_a1_a2": "A big, soft chair for one person with side supports for your arms.",
+      "scaffolding_clues": [
+        "A soft chair for one person where you can rest your arms.",
+        "Combine 'arm' + 'chair'!",
+        "a _ _ _ _ _ _ r (8 letters)"
+      ]
+    },
+    {
+      "id": "v30",
+      "word": "cooker",
+      "ipa": "/ˈkʊkə(r)/",
+      "pos": "n.",
+      "meaning_vi": "bếp nấu",
+      "category": "appliance",
+      "pdf_example_en": "There is a cooker in the kitchen.",
+      "pdf_example_vi": "Có một cái bếp trong nhà bếp.",
+      "description_a1_a2": "A large kitchen appliance with burners and an oven used for cooking hot food.",
+      "scaffolding_clues": [
+        "Which kitchen machine do you use to cook food?",
+        "Take the verb 'cook' and add '-er'!",
+        "c _ _ _ _ r (6 letters)"
+      ]
+    },
+    {
+      "id": "v31",
+      "word": "town house",
+      "ipa": "/ˈtaʊn haʊs/",
+      "pos": "n.",
+      "meaning_vi": "nhà phố",
+      "category": "house_type",
+      "pdf_example_en": "My family lives in a town house.",
+      "pdf_example_vi": "Gia đình tôi sống trong một ngôi nhà phố.",
+      "description_a1_a2": "A narrow house with two or more floors built right next to other houses on a city street.",
+      "scaffolding_clues": [
+        "A house in a town or city, built next to neighbouring houses.",
+        "Two words: 't... house'.",
+        "t _ _ n  h _ _ _ e"
+      ]
+    },
+    {
+      "id": "v32",
+      "word": "country house",
+      "ipa": "/ˈkʌntri haʊs/",
+      "pos": "n.",
+      "meaning_vi": "nhà ở nông thôn",
+      "category": "house_type",
+      "pdf_example_en": "They have a peaceful country house.",
+      "pdf_example_vi": "Họ có một ngôi nhà nông thôn yên bình.",
+      "description_a1_a2": "A house located in the countryside, often surrounded by gardens and fields.",
+      "scaffolding_clues": [
+        "A house in the countryside, away from the busy city.",
+        "Two words: 'c... house'.",
+        "c _ _ _ _ _ y  h _ _ _ e"
+      ]
+    },
+    {
+      "id": "v33",
+      "word": "villa",
+      "ipa": "/ˈvɪlə/",
+      "pos": "n.",
+      "meaning_vi": "biệt thự",
+      "category": "house_type",
+      "pdf_example_en": "That big house with a swimming pool is a villa.",
+      "pdf_example_vi": "Ngôi nhà lớn có bể bơi kia là một căn biệt thự.",
+      "description_a1_a2": "A very large, luxurious house with a garden or swimming pool.",
+      "scaffolding_clues": [
+        "A big luxury house, often with a pool and garden.",
+        "A 5-letter word starting with 'v' and having double 'l'.",
+        "v _ _ _ a (5 letters)"
+      ]
+    },
+    {
+      "id": "v34",
+      "word": "washing machine",
+      "ipa": "/ˈwɒʃɪŋ məʃiːn/",
+      "pos": "n.",
+      "meaning_vi": "máy giặt",
+      "category": "appliance",
+      "pdf_example_en": "There is a washing machine in the bathroom.",
+      "pdf_example_vi": "Có một chiếc máy giặt trong phòng tắm.",
+      "description_a1_a2": "An electric machine that washes your dirty clothes.",
+      "scaffolding_clues": [
+        "Which machine washes dirty clothes (not dishes)?",
+        "Two words: 'w... machine'.",
+        "w _ _ _ _ _ g  m _ _ _ _ _ e"
+      ]
+    }
+  ],
+  "stage2_error_bank": [
+    { "id": "b01", "scene": "A hat lies on the floor underneath a bed.", "wrong": "The pretty hat is on the bed.", "bug_part": "on", "correct": "The pretty hat is under the bed.", "error_type": "Preposition of place", "explain": "The hat is below the bed, so use 'under', not 'on'." },
+    { "id": "b02", "scene": "A cat sits right beside a bathroom sink.", "wrong": "The cat is in the sink.", "bug_part": "in", "correct": "The cat is next to the sink.", "error_type": "Preposition of place", "explain": "The cat is beside the sink, so use 'next to' instead of 'in'." },
+    { "id": "b03", "scene": "A swimming pool is located in the front yard directly ahead of a house.", "wrong": "The swimming pool is next to the house.", "bug_part": "next to", "correct": "The swimming pool is in front of the house.", "error_type": "Preposition of place", "explain": "The pool is ahead of the house, so use 'in front of'." },
+    { "id": "b04", "scene": "A round coffee table stands in the middle of two armchairs.", "wrong": "The coffee table is in front of the chairs.", "bug_part": "in front of", "correct": "The coffee table is between the chairs.", "error_type": "Preposition of place", "explain": "The table is in the middle of two chairs, so use 'between'." },
+    { "id": "b05", "scene": "A single large refrigerator stands in a kitchen.", "wrong": "There are a big frizge in my kitchen.", "bug_part": "are ... frizge", "correct": "There is a big fridge in my kitchen.", "error_type": "There is/are & Spelling", "explain": "Use 'There is' with a singular noun, and spell 'fridge' with a 'd'." },
+    { "id": "b06", "scene": "Two bathrooms on the second floor of a house.", "wrong": "There is two bathroom on the second floor.", "bug_part": "is ... bathroom", "correct": "There are two bathrooms on the second floor.", "error_type": "There is/are & Plural", "explain": "With 'two', use 'There are' and plural 'bathrooms'." },
+    { "id": "b07", "scene": "A bedroom right beside a living room.", "wrong": "His bedbroom is next to the living room.", "bug_part": "bedbroom", "correct": "His bedroom is next to the living room.", "error_type": "Spelling", "explain": "Spell 'bedroom' without an extra 'b'." },
+    { "id": "b08", "scene": "A suit hanging inside a wooden wardrobe.", "wrong": "He hung his suit in the kitchen.", "bug_part": "kitchen", "correct": "He hung his suit in the wardrobe.", "error_type": "Vocabulary logic", "explain": "Clothes are hung in a 'wardrobe', not in the 'kitchen'." },
+    { "id": "b09", "scene": "A bedroom wall with no air-conditioner.", "wrong": "There aren't an air-conditioner in her room.", "bug_part": "aren't", "correct": "There isn't an air-conditioner in her room.", "error_type": "There isn't / aren't", "explain": "'an air-conditioner' is singular, so use 'There isn't'." },
+    { "id": "b10", "scene": "A house floor plan with 2 bedrooms, 1 living room, and 1 kitchen.", "wrong": "The house has two bedroom, a living room and a kitchen.", "bug_part": "two bedroom", "correct": "The house has two bedrooms, a living room and a kitchen.", "error_type": "Plural noun", "explain": "After 'two', use the plural form 'bedrooms'." },
+    { "id": "b11", "scene": "A bowl of soup being heated inside a microwave.", "wrong": "Reheat the soup in the wardrobe.", "bug_part": "wardrobe", "correct": "Reheat the soup in the microwave.", "error_type": "Vocabulary logic", "explain": "We reheat soup in a 'microwave', not a 'wardrobe'." },
+    { "id": "b12", "scene": "One flower vase resting on a dining table.", "wrong": "There are a vase of flowers on the table.", "bug_part": "are", "correct": "There is a vase of flowers on the table.", "error_type": "There is / There are", "explain": "'a vase of flowers' is singular, so use 'There is'." },
+    { "id": "b13", "scene": "A kitchen appliance washing dirty plates and bowls.", "wrong": "We bought a washing machine to wash dirty dishes.", "bug_part": "washing machine", "correct": "We bought a dishwasher to wash dirty dishes.", "error_type": "Vocabulary logic", "explain": "A 'dishwasher' washes dishes; a 'washing machine' washes clothes." },
+    { "id": "b14", "scene": "A schoolbag and a football lying underneath a bed.", "wrong": "The schoolbag and the ball is on the bed.", "bug_part": "is on", "correct": "The schoolbag and the ball are under the bed.", "error_type": "Subject-verb agreement & Preposition", "explain": "Two items need 'are', and they are underneath ('under') the bed." },
+    { "id": "b15", "scene": "A traditional house on wooden poles in the countryside.", "wrong": "My grandparents live in a still house.", "bug_part": "still", "correct": "My grandparents live in a stilt house.", "error_type": "Spelling", "explain": "Spell it 'stilt house' (with a 't' at the end of 'stilt')." },
+    { "id": "b16", "scene": "Two ceiling fans in a living room.", "wrong": "Is there two fans in the living room?", "bug_part": "Is there", "correct": "Are there two fans in the living room?", "error_type": "Question form", "explain": "'two fans' is plural, so ask 'Are there...'." },
+    { "id": "b17", "scene": "A dog hiding at the back of a bookshelf.", "wrong": "The dog is in front of the bookshelf.", "bug_part": "in front of", "correct": "The dog is behind the bookshelf.", "error_type": "Preposition of place", "explain": "The dog is at the back of the bookshelf, so use 'behind'." },
+    { "id": "b18", "scene": "An untidy bedroom with clothes and toys on the floor.", "wrong": "Your bedroom is very mesy.", "bug_part": "mesy", "correct": "Your bedroom is very messy.", "error_type": "Spelling", "explain": "'messy' is spelled with double 's'." }
+  ],
+  "stage3_personalization_bank": [
+    { "id": "p01", "word": "bedroom", "starters": ["In my bedroom, there is...", "My bedroom is..."] },
+    { "id": "p02", "word": "fridge", "starters": ["There is milk in my fridge.", "In our fridge, there are..."] },
+    { "id": "p03", "word": "sofa", "starters": ["There is a big sofa in...", "I like sitting on the sofa..."] },
+    { "id": "p04", "word": "living room", "starters": ["My living room has...", "There is a TV in my living room."] },
+    { "id": "p05", "word": "kitchen", "starters": ["My mom cooks in the kitchen.", "There is a fridge in our kitchen."] },
+    { "id": "p06", "word": "wardrobe", "starters": ["My clothes are in the wardrobe.", "There is a wardrobe next to..."] },
+    { "id": "p07", "word": "air-conditioner", "starters": ["There is an air-conditioner in...", "There isn't an air-conditioner in..."] },
+    { "id": "p08", "word": "messy", "starters": ["My bedroom is sometimes messy.", "My desk is not messy."] },
+    { "id": "p09", "word": "behind", "starters": ["My chair is behind the desk.", "There is a tree behind my house."] },
+    { "id": "p10", "word": "next to", "starters": ["My desk is next to my bed.", "My bedroom is next to..."] },
+    { "id": "p11", "word": "between", "starters": ["My bed is between the desk and...", "The table is between two chairs."] },
+    { "id": "p12", "word": "under", "starters": ["My shoes are under the bed.", "There is a ball under the table."] },
+    { "id": "p13", "word": "in front of", "starters": ["There is a yard in front of my house.", "The table is in front of the sofa."] },
+    { "id": "p14", "word": "apartment", "starters": ["I live in a small apartment.", "My cousin lives in an apartment."] },
+    { "id": "p15", "word": "cupboard", "starters": ["There are bowls in the cupboard.", "The cupboard is in the kitchen."] },
+    { "id": "p16", "word": "microwave", "starters": ["There is a microwave in my kitchen.", "I heat food in the microwave."] },
+    { "id": "p17", "word": "dishwasher", "starters": ["I want a dishwasher for my mom.", "There isn't a dishwasher in my kitchen."] },
+    { "id": "p18", "word": "furniture", "starters": ["My house has new furniture.", "There is wooden furniture in..."] }
+  ]
+}

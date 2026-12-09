@@ -1,0 +1,1879 @@
+{
+  "meta": {
+    "title": "Từ vựng Unit 2: My House — Tiếng Anh 6 Global Success",
+    "sourceUrl": "https://loigiaihay.com/vocabulary-tu-vung-unit-2-sgk-tieng-anh-6-moi-c134a22010.html",
+    "totalWords": 61,
+    "wordsWithImage": 59,
+    "wordsWithoutImage": [
+      "live",
+      "uncle"
+    ],
+    "note": "Trường 'vocabulary' chứa dữ liệu trích xuất đầy đủ; trường 'stage1' tương thích trực tiếp với trình nhập JSON (Ctrl + Shift + B) của BipBo Island Quest."
+  },
+  "vocabulary": [
+    {
+      "index": 1,
+      "section": "Getting Started",
+      "word": "room",
+      "ipa": "/ruːm/",
+      "pos": "noun",
+      "vi": "phòng",
+      "exampleEn": "His room looks so big.",
+      "exampleVi": "Phòng của anh ấy trông thật lớn.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/1room.jpg"
+    },
+    {
+      "index": 2,
+      "section": "Getting Started",
+      "word": "sister",
+      "ipa": "/ˈsɪstə(r)/",
+      "pos": "noun",
+      "vi": "em gái, chị gái",
+      "exampleEn": "She is my sister.",
+      "exampleVi": "Cô là em gái của tôi.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0816/sister.png"
+    },
+    {
+      "index": 3,
+      "section": "Getting Started",
+      "word": "behind",
+      "ipa": "/bɪˈhaɪnd/",
+      "pos": "preposition",
+      "vi": "phía sau",
+      "exampleEn": "Is there a TV behind you?",
+      "exampleVi": "Có TV phía sau bạn không?",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/3behind.jpeg"
+    },
+    {
+      "index": 4,
+      "section": "Getting Started",
+      "word": "where",
+      "ipa": "/weə(r)/",
+      "pos": "adverb",
+      "vi": "ở đâu",
+      "exampleEn": "Where do you live, Mi?",
+      "exampleVi": "Mi, bạn sống ở đâu vậy?",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/4where.jpg"
+    },
+    {
+      "index": 5,
+      "section": "Getting Started",
+      "word": "live",
+      "ipa": "/lɪv/",
+      "pos": "verb",
+      "vi": "sống",
+      "exampleEn": "I live near here.",
+      "exampleVi": "Tôi sống gần đây.",
+      "imageUrl": null
+    },
+    {
+      "index": 6,
+      "section": "Getting Started",
+      "word": "townhouse",
+      "ipa": "/ˈtaʊn.haʊs/",
+      "pos": "noun",
+      "vi": "căn nhà phố",
+      "exampleEn": "I live in a townhouse.",
+      "exampleVi": "Tôi sống trong một căn nhà phố.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/6townhouse.jpg"
+    },
+    {
+      "index": 7,
+      "section": "Getting Started",
+      "word": "parents",
+      "ipa": "/ˈpeərənts/",
+      "pos": "noun",
+      "vi": "bố mẹ",
+      "exampleEn": "I live with my parents and younger brother.",
+      "exampleVi": "Tôi sống cùng bố mẹ và em trai tôi.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/7parents_1.jpg"
+    },
+    {
+      "index": 8,
+      "section": "Getting Started",
+      "word": "flat",
+      "ipa": "/flæt/",
+      "pos": "noun",
+      "vi": "căn hộ",
+      "exampleEn": "We are moving to a flat next month!",
+      "exampleVi": "Chúng tôi sẽ chuyển sang một căn hộ vào tháng tới!",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/8flat_1.jpg"
+    },
+    {
+      "index": 9,
+      "section": "Getting Started",
+      "word": "aunt",
+      "ipa": "/ɑːnt/",
+      "pos": "noun",
+      "vi": "dì/ cô/ bác gái",
+      "exampleEn": "My aunt lives near there.",
+      "exampleVi": "Dì tôi sống gần đó.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/9aunt.jpg"
+    },
+    {
+      "index": 10,
+      "section": "Getting Started",
+      "word": "cousin",
+      "ipa": "/ˈkʌzn/",
+      "pos": "noun",
+      "vi": "anh/ chị/ em họ",
+      "exampleEn": "I can play with my cousin.",
+      "exampleVi": "Tôi có thể chơi với anh họ của tôi.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/10cousin.jpg"
+    },
+    {
+      "index": 11,
+      "section": "Getting Started",
+      "word": "living room",
+      "ipa": "/ˈlɪvɪŋ ruːm/",
+      "pos": "noun",
+      "vi": "phòng khách",
+      "exampleEn": "There is a living room.",
+      "exampleVi": "Đây là một phòng khách.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/11living-room.jpg"
+    },
+    {
+      "index": 12,
+      "section": "Getting Started",
+      "word": "bedroom",
+      "ipa": "/ˈbedruːm/",
+      "pos": "noun",
+      "vi": "phòng ngủ",
+      "exampleEn": "There's a bedroom.",
+      "exampleVi": "Có một phòng ngủ.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/12bedroom.jpg"
+    },
+    {
+      "index": 13,
+      "section": "Getting Started",
+      "word": "kitchen",
+      "ipa": "/ˈkɪtʃɪn/",
+      "pos": "noun",
+      "vi": "phòng bếp",
+      "exampleEn": "There's a kitchen in my house.",
+      "exampleVi": "Có một gian bếp trong ngôi nhà của tôi.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/13kitchen.jpg"
+    },
+    {
+      "index": 14,
+      "section": "Getting Started",
+      "word": "bathroom",
+      "ipa": "/ˈbæθ.rʊm/",
+      "pos": "noun",
+      "vi": "phòng tắm",
+      "exampleEn": "There are two bathrooms.",
+      "exampleVi": "Có hai phòng tắm.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/14bathrooms.jpg"
+    },
+    {
+      "index": 15,
+      "section": "Getting Started",
+      "word": "buy",
+      "ipa": "/baɪ/",
+      "pos": "verb",
+      "vi": "mua",
+      "exampleEn": "Where did you buy them?",
+      "exampleVi": "Bạn đã mua chúng ở đâu vậy?",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/15buy.jpg"
+    },
+    {
+      "index": 16,
+      "section": "Getting Started",
+      "word": "house",
+      "ipa": "/haʊs/",
+      "pos": "noun",
+      "vi": "nhà",
+      "exampleEn": "In the department store near our house.",
+      "exampleVi": "Trong cửa hàng bách hóa gần nhà của chúng tôi.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/16house.jpg"
+    },
+    {
+      "index": 17,
+      "section": "Getting Started",
+      "word": "lamp",
+      "ipa": "/læmp/",
+      "pos": "noun",
+      "vi": "đèn",
+      "exampleEn": "Don't forget we need two lamps for my bedroom.",
+      "exampleVi": "Đừng quên chúng ta cần hai chiếc đèn cho phòng ngủ của tôi.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/17lamps.jpg"
+    },
+    {
+      "index": 18,
+      "section": "A Closer Look 1",
+      "word": "sink",
+      "ipa": "/sɪŋk/",
+      "pos": "noun",
+      "vi": "bồn rửa",
+      "exampleEn": "My room has two sinks.",
+      "exampleVi": "Phòng của tôi có hai bồn rửa.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/18sinks.jpg"
+    },
+    {
+      "index": 19,
+      "section": "A Closer Look 1",
+      "word": "dishwasher",
+      "ipa": "/ˈdɪʃwɒʃə(r)/",
+      "pos": "noun",
+      "vi": "máy rửa bát",
+      "exampleEn": "I have a dishwasher in my kitchen.",
+      "exampleVi": "Tôi có một máy rửa bát trong nhà bếp của tôi.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/295183457-350343233962738-5416501563078578716-n.jpg"
+    },
+    {
+      "index": 20,
+      "section": "A Closer Look 1",
+      "word": "chest of drawers",
+      "ipa": "/ˌtʃest əv ˈdrɔːrz/",
+      "pos": "noun",
+      "vi": "tủ có ngăn kéo",
+      "exampleEn": "I have one chest of drawers in my room.",
+      "exampleVi": "Tôi có một cái tủ có ngăn kéo trong phòng.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/294796365-280020671005243-1410679913039728799-n.jpg"
+    },
+    {
+      "index": 21,
+      "section": "A Closer Look 1",
+      "word": "fridge",
+      "ipa": "/frɪdʒ/",
+      "pos": "noun",
+      "vi": "tủ lạnh",
+      "exampleEn": "I have a fridge in my living room.",
+      "exampleVi": "Tôi có một tủ lạnh trong phòng khách của tôi.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/294974667-763570334770764-7573457640968067345-n.jpg"
+    },
+    {
+      "index": 22,
+      "section": "A Closer Look 1",
+      "word": "picture",
+      "ipa": "/ˈpɪktʃə(r)/",
+      "pos": "noun",
+      "vi": "bức tranh",
+      "exampleEn": "I have a picture in my living room.",
+      "exampleVi": "Tôi có một bức tranh trong phòng khách của tôi.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/22picture.jpg"
+    },
+    {
+      "index": 23,
+      "section": "A Closer Look 1",
+      "word": "hall",
+      "ipa": "/hɔːl/",
+      "pos": "noun",
+      "vi": "hành lang",
+      "exampleEn": "There is a meeting room down the hall from my office.",
+      "exampleVi": "Có một phòng họp ở dưới hành lang từ văn phòng của tôi.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/23hall.jpg"
+    },
+    {
+      "index": 24,
+      "section": "A Closer Look 1",
+      "word": "toilet",
+      "ipa": "/ˈtɔɪlət/",
+      "pos": "noun",
+      "vi": "nhà vệ sinh",
+      "exampleEn": "I have one toilet in my bathroom.",
+      "exampleVi": "Tôi có một nhà vệ sinh trong phòng tắm của mình.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/24toilet.jpg"
+    },
+    {
+      "index": 25,
+      "section": "A Closer Look 1",
+      "word": "sofa",
+      "ipa": "/ˈsəʊfə/",
+      "pos": "noun",
+      "vi": "ghế sofa",
+      "exampleEn": "My house has two sofas.",
+      "exampleVi": "Nhà tôi có hai chiếc ghế sofa.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/25sofa.jpg"
+    },
+    {
+      "index": 26,
+      "section": "A Closer Look 1",
+      "word": "television",
+      "ipa": "/ˈtelɪvɪʒn/",
+      "pos": "noun",
+      "vi": "tivi, truyền hình, vô tuyến",
+      "exampleEn": "I have a sofa and a television.",
+      "exampleVi": "Tôi có một chiếc ghế sofa và một chiếc tivi.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/26television.jpg"
+    },
+    {
+      "index": 27,
+      "section": "A Closer Look 1",
+      "word": "grandmother",
+      "ipa": "/ˈɡrænmʌðə(r)/",
+      "pos": "noun",
+      "vi": "bà (nội/ ngoại)",
+      "exampleEn": "My grandmother's house is in Hanoi.",
+      "exampleVi": "Nhà bà tôi ở Hà Nội.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/27grandmother.jpg"
+    },
+    {
+      "index": 28,
+      "section": "A Closer Look 1",
+      "word": "desk",
+      "ipa": "/desk/",
+      "pos": "noun",
+      "vi": "bàn có ngăn kéo",
+      "exampleEn": "This is my sister's desk.",
+      "exampleVi": "Đây là bàn của em gái tôi.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/28desk.jpg"
+    },
+    {
+      "index": 29,
+      "section": "A Closer Look 1",
+      "word": "uncle",
+      "ipa": "/ˈʌŋkl/",
+      "pos": "noun",
+      "vi": "chú/ cậu/ bác trai",
+      "exampleEn": "My cousin's dad is my uncle.",
+      "exampleVi": "Bố của anh họ tôi là chú của tôi.",
+      "imageUrl": null
+    },
+    {
+      "index": 30,
+      "section": "A Closer Look 1",
+      "word": "small",
+      "ipa": "/smɔːl/",
+      "pos": "adjective",
+      "vi": "nhỏ",
+      "exampleEn": "Nam's house is small.",
+      "exampleVi": "Nhà của Nam thì nhỏ.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/30small.jpg"
+    },
+    {
+      "index": 31,
+      "section": "A Closer Look 1",
+      "word": "mum",
+      "ipa": "/mʌm/",
+      "pos": "noun",
+      "vi": "mẹ",
+      "exampleEn": "Mum, are you home?",
+      "exampleVi": "Mẹ, mẹ có ở nhà không?",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0816/mom.png"
+    },
+    {
+      "index": 32,
+      "section": "A Closer Look 1",
+      "word": "chopsticks",
+      "ipa": "/ˈtʃɒpstɪks/",
+      "pos": "noun",
+      "vi": "đôi đũa",
+      "exampleEn": "I have bought these new bowls and chopsticks.",
+      "exampleVi": "Tôi đã mua những chiếc bát và đôi đũa mới này.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/32chopsticks.jpg"
+    },
+    {
+      "index": 33,
+      "section": "A Closer Look 1",
+      "word": "bowl",
+      "ipa": "/bəʊl/",
+      "pos": "noun",
+      "vi": "bát",
+      "exampleEn": "My house has a lot of bowls.",
+      "exampleVi": "Nhà tôi có rất nhiều bát.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/33bowl.jpg"
+    },
+    {
+      "index": 34,
+      "section": "A Closer Look 1",
+      "word": "on",
+      "ipa": "/ɒn/",
+      "pos": "preposition",
+      "vi": "ở trên",
+      "exampleEn": "The dog is on the chair.",
+      "exampleVi": "Con chó đang ở trên ghế.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/34on.png"
+    },
+    {
+      "index": 35,
+      "section": "A Closer Look 1",
+      "word": "in front of",
+      "ipa": "/ɪn frʌnt əv/",
+      "pos": "preposition",
+      "vi": "ở trước",
+      "exampleEn": "The dog is in front of the house.",
+      "exampleVi": "Con chó ở trước nhà.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/35in-front-of.png"
+    },
+    {
+      "index": 36,
+      "section": "A Closer Look 1",
+      "word": "between",
+      "ipa": "/bɪˈtwiːn/",
+      "pos": "preposition",
+      "vi": "ở giữa",
+      "exampleEn": "The cat is between the lamp and the chair.",
+      "exampleVi": "Con mèo ở giữa đèn và ghế.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/294175082-437274054784924-3421590645958911495-n.jpg"
+    },
+    {
+      "index": 37,
+      "section": "A Closer Look 1",
+      "word": "under",
+      "ipa": "/ˈʌndə(r)/",
+      "pos": "preposition",
+      "vi": "ở dưới",
+      "exampleEn": "The cat is under the lamp.",
+      "exampleVi": "Con mèo ở dưới ngọn đèn.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/37under.png"
+    },
+    {
+      "index": 38,
+      "section": "Communication",
+      "word": "wall",
+      "ipa": "/wɔːl/",
+      "pos": "noun",
+      "vi": "tường",
+      "exampleEn": "How about putting a picture on the wall?",
+      "exampleVi": "Làm thế nào về việc treo một bức tranh lên tường?",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/38wall.jpg"
+    },
+    {
+      "index": 39,
+      "section": "Communication",
+      "word": "department store",
+      "ipa": "/dɪˈpɑːrt.mənt ˌstɔːr/",
+      "pos": "noun",
+      "vi": "cửa hàng bách hóa",
+      "exampleEn": "Let's go to the department store to buy one.",
+      "exampleVi": "Hãy đến cửa hàng bách hóa để mua một cái.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/294865400-548301433746947-1063235573889733521-n.jpg"
+    },
+    {
+      "index": 40,
+      "section": "Communication",
+      "word": "school bag",
+      "ipa": "/ˈskuːl.bæɡ/",
+      "pos": "noun",
+      "vi": "cái cặp",
+      "exampleEn": "The school bag is on the table.",
+      "exampleVi": "Cái cặp ở trên bàn.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/40school-bag.jpg"
+    },
+    {
+      "index": 41,
+      "section": "Communication",
+      "word": "clock",
+      "ipa": "/klɑːk/",
+      "pos": "noun",
+      "vi": "đồng hồ treo tường",
+      "exampleEn": "The picture is between the clocks.",
+      "exampleVi": "Bức tranh nằm giữa những chiếc đồng hồ.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/294877895-1089320141674135-5818652630641562102-n.jpg"
+    },
+    {
+      "index": 42,
+      "section": "Communication",
+      "word": "computer",
+      "ipa": "/kəmˈpjuːtə(r)/",
+      "pos": "noun",
+      "vi": "máy tính",
+      "exampleEn": "The cat is in front of the computer.",
+      "exampleVi": "Con mèo đang ở phía trước của máy tính.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/42computer.png"
+    },
+    {
+      "index": 43,
+      "section": "Communication",
+      "word": "pillow",
+      "ipa": "/ˈpɪləʊ/",
+      "pos": "noun",
+      "vi": "gối",
+      "exampleEn": "The cap is under the pillow.",
+      "exampleVi": "Cái mũ đang ở dưới gối.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/43pillow.jpg"
+    },
+    {
+      "index": 44,
+      "section": "Communication",
+      "word": "window",
+      "ipa": "/ˈwɪndəʊ/",
+      "pos": "noun",
+      "vi": "cửa sổ",
+      "exampleEn": "There is a big window in this room.",
+      "exampleVi": "Có một cửa sổ lớn trong phòng này.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/44window_1.jpg"
+    },
+    {
+      "index": 45,
+      "section": "Communication",
+      "word": "middle",
+      "ipa": "/ˈmɪdl/",
+      "pos": "noun",
+      "vi": "ở giữa",
+      "exampleEn": "A table in the middle of the room.",
+      "exampleVi": "Một cái bàn ở giữa phòng.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/45middle.png"
+    },
+    {
+      "index": 46,
+      "section": "Communication",
+      "word": "family",
+      "ipa": "/ˈfæməli/",
+      "pos": "noun",
+      "vi": "gia đình",
+      "exampleEn": "There are two family photos on the wall.",
+      "exampleVi": "Có hai bức ảnh gia đình trên tường.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/46family.jpg"
+    },
+    {
+      "index": 47,
+      "section": "Skills 1",
+      "word": "letter",
+      "ipa": "/ˈletə(r)/",
+      "pos": "noun",
+      "vi": "bức thư",
+      "exampleEn": "Is it an email or a letter?",
+      "exampleVi": "Đó là một email hay một bức thư?",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/47letter.jpg"
+    },
+    {
+      "index": 48,
+      "section": "Skills 1",
+      "word": "who",
+      "ipa": "/huː/",
+      "pos": "pronoun",
+      "vi": "ai",
+      "exampleEn": "Who is Nick in Da Lat with?",
+      "exampleVi": "Nick ở Đà Lạt với ai?",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0816/who.jpg"
+    },
+    {
+      "index": 49,
+      "section": "Skills 1",
+      "word": "hotel",
+      "ipa": "/həʊˈtel/",
+      "pos": "noun",
+      "vi": "khách sạn",
+      "exampleEn": "How many rooms are there in the hotel?",
+      "exampleVi": "Có bao nhiêu phòng trong khách sạn?",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/49hotel.jpg"
+    },
+    {
+      "index": 50,
+      "section": "Skills 1",
+      "word": "put",
+      "ipa": "/pʊt/",
+      "pos": "verb",
+      "vi": "để, đặt",
+      "exampleEn": "I put my bag under the bed.",
+      "exampleVi": "Tôi để túi dưới gầm giường.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0816/put.jpg"
+    },
+    {
+      "index": 51,
+      "section": "Skills 1",
+      "word": "wardrobe",
+      "ipa": "/ˈwɔːdrəʊb/",
+      "pos": "noun",
+      "vi": "tủ quần áo",
+      "exampleEn": "There's a wardrobe.",
+      "exampleVi": "Có một tủ quần áo.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/51wardrobe.jpg"
+    },
+    {
+      "index": 52,
+      "section": "Skills 1",
+      "word": "shark",
+      "ipa": "/ʃɑːk/",
+      "pos": "noun",
+      "vi": "cá mập",
+      "exampleEn": "There's a big shark at the door.",
+      "exampleVi": "Có một con cá mập lớn ở cửa.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/52shark.jpg"
+    },
+    {
+      "index": 53,
+      "section": "Skills 2",
+      "word": "people",
+      "ipa": "/ˈpiːpl/",
+      "pos": "noun",
+      "vi": "người",
+      "exampleEn": "There are four people in my family.",
+      "exampleVi": "Có bốn người trong gia đình tôi.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/292605595-1006081316757442-7796382001773837141-n.jpg",
+      "sourceNote": "Trang gốc ghi nhầm từ loại (v), đã chuẩn hóa thành noun."
+    },
+    {
+      "index": 54,
+      "section": "Looking Back",
+      "word": "brother",
+      "ipa": "/ˈbrʌðə(r)/",
+      "pos": "noun",
+      "vi": "anh/ em trai",
+      "exampleEn": "My brother has a TV.",
+      "exampleVi": "Anh trai tôi có một cái TV.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/54brother.jpg"
+    },
+    {
+      "index": 55,
+      "section": "Looking Back",
+      "word": "bookshelf",
+      "ipa": "/ˈbʊkʃelf/",
+      "pos": "noun",
+      "vi": "giá sách",
+      "exampleEn": "She has a big bookshelf.",
+      "exampleVi": "Cô ấy có một cái giá sách lớn.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/55bookshelf.jpg"
+    },
+    {
+      "index": 56,
+      "section": "Looking Back",
+      "word": "grandfather",
+      "ipa": "/ˈɡrænfɑːðə(r)/",
+      "pos": "noun",
+      "vi": "ông (nội/ ngoại)",
+      "exampleEn": "My grandfather likes the kitchen the best.",
+      "exampleVi": "Ông tôi thích nhất là nhà bếp.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/294767551-374511141453279-7582287225694529481-n.jpg"
+    },
+    {
+      "index": 57,
+      "section": "Looking Back",
+      "word": "daughter",
+      "ipa": "/ˈdɔːtə(r)/",
+      "pos": "noun",
+      "vi": "con gái (ruột)",
+      "exampleEn": "My aunt has a daughter named Vy.",
+      "exampleVi": "Dì tôi có một cô con gái tên Vy.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/294680993-458614899136913-6096536479387565573-n.jpg"
+    },
+    {
+      "index": 58,
+      "section": "Project",
+      "word": "draw",
+      "ipa": "/drɔː/",
+      "pos": "verb",
+      "vi": "vẽ",
+      "exampleEn": "Draw your own strange house.",
+      "exampleVi": "Vẽ ngôi nhà kỳ lạ của riêng bạn.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/58draw.jpg"
+    },
+    {
+      "index": 59,
+      "section": "Project",
+      "word": "strange",
+      "ipa": "/streɪndʒ/",
+      "pos": "adjective",
+      "vi": "lạ",
+      "exampleEn": "This is a strange house.",
+      "exampleVi": "Đây là một căn nhà thật kì lạ.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0816/strange.png"
+    },
+    {
+      "index": 60,
+      "section": "Project",
+      "word": "decorate",
+      "ipa": "/ˈdekəreɪt/",
+      "pos": "verb",
+      "vi": "trang trí",
+      "exampleEn": "They decorate the wedding car with ribbons and flowers.",
+      "exampleVi": "Họ trang trí xe cưới bằng ruy băng và hoa.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/294670602-758327555290075-7713143080675326312-n.jpg"
+    },
+    {
+      "index": 61,
+      "section": "Project",
+      "word": "furniture",
+      "ipa": "/ˈfɜːnɪtʃə(r)/",
+      "pos": "noun (uncountable)",
+      "vi": "nội thất",
+      "exampleEn": "They have a lot of antique furniture.",
+      "exampleVi": "Họ có rất nhiều đồ nội thất cổ.",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/61furniture.jpg"
+    }
+  ],
+  "stage1": [
+    {
+      "id": "lgh_1",
+      "format": "cloze",
+      "word": "room",
+      "ipa": "/ruːm/",
+      "pos": "noun",
+      "vi": "phòng",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/1room.jpg",
+      "img": "",
+      "desc": "My house is small, so I share a ______ with my younger sister.",
+      "promptB1": "After tidying up all morning, his ______ looks much bigger and brighter.",
+      "hintNuance": "A separate space inside a house with walls and a door.",
+      "examples": [
+        "His room looks so big.",
+        "This room has two large windows.",
+        "My sister and I share a cozy room on the second floor."
+      ],
+      "note": "Từ gốc ghép tạo thành 'bedroom', 'living room', 'bathroom'."
+    },
+    {
+      "id": "lgh_2",
+      "format": "cloze",
+      "word": "sister",
+      "ipa": "/ˈsɪstə(r)/",
+      "pos": "noun",
+      "vi": "em gái, chị gái",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0816/sister.png",
+      "img": "",
+      "desc": "Lan is my younger ______. She is in Grade 4.",
+      "promptB1": "My older ______ helps me decorate my bedroom every weekend.",
+      "hintNuance": "A girl or woman who has the same parents as you.",
+      "examples": [
+        "She is my sister.",
+        "My younger sister loves drawing strange houses.",
+        "I often share my bedroom and comic books with my older sister."
+      ],
+      "note": "Phân biệt: 'older sister' (chị gái), 'younger sister' (em gái)."
+    },
+    {
+      "id": "lgh_3",
+      "format": "cloze",
+      "word": "behind",
+      "ipa": "/bɪˈhaɪnd/",
+      "pos": "preposition",
+      "vi": "phía sau",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/3behind.jpeg",
+      "img": "",
+      "desc": "The mouse is standing ______ the box.",
+      "promptB1": "The mouse is standing ______ the box.",
+      "hintNuance": "At the back of someone or something (opposite of 'in front of').",
+      "examples": [
+        "Is there a TV behind you?",
+        "The dog is hiding behind the bookshelf.",
+        "There is a tall green tree behind my grandparents' house."
+      ],
+      "note": "Trái nghĩa với 'in front of' (phía trước).",
+      "lockedPrompt": true,
+      "imageCaption": "A grey cartoon mouse standing behind an orange box."
+    },
+    {
+      "id": "lgh_4",
+      "format": "cloze",
+      "word": "where",
+      "ipa": "/weə(r)/",
+      "pos": "adverb",
+      "vi": "ở đâu",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/4where.jpg",
+      "img": "",
+      "desc": "______ do you live, Mi? — I live in a town house.",
+      "promptB1": "Excuse me, ______ did you buy those colorful lamps?",
+      "hintNuance": "Question word used to ask about a place or location.",
+      "examples": [
+        "Where do you live, Mi?",
+        "Where is the bathroom in this house?",
+        "Do you know where my school bag and pillow are?"
+      ],
+      "note": "Không nhầm chính tả với 'were' (quá khứ của 'are')."
+    },
+    {
+      "id": "lgh_5",
+      "format": "cloze",
+      "word": "live",
+      "ipa": "/lɪv/",
+      "pos": "verb",
+      "vi": "sống",
+      "imageUrl": "",
+      "img": "",
+      "desc": "I ______ with my parents and younger brother in Ha Noi.",
+      "promptB1": "My grandparents ______ in a peaceful country house near a river.",
+      "hintNuance": "To have your home in a particular place.",
+      "examples": [
+        "I live near here.",
+        "We live in a small apartment in the city.",
+        "My cousin and her parents live in a modern townhouse."
+      ],
+      "note": "Không nhầm 'live' (sống) với 'leave' (rời đi)."
+    },
+    {
+      "id": "lgh_6",
+      "format": "cloze",
+      "word": "townhouse",
+      "ipa": "/ˈtaʊn.haʊs/",
+      "pos": "noun",
+      "vi": "căn nhà phố",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/6townhouse.jpg",
+      "img": "",
+      "desc": "My family lives in a tall ______ on a busy street in the city.",
+      "promptB1": "Unlike a country cottage, a ______ is built in a row inside a town or city.",
+      "hintNuance": "A multi-floor house in a town or city, often joined to neighboring houses.",
+      "examples": [
+        "I live in a townhouse.",
+        "Her townhouse has three floors and a small balcony.",
+        "There is a department store just five minutes from our townhouse."
+      ],
+      "note": "Có thể viết liền 'townhouse' hoặc tách 'town house'."
+    },
+    {
+      "id": "lgh_7",
+      "format": "cloze",
+      "word": "parents",
+      "ipa": "/ˈpeərənts/",
+      "pos": "noun",
+      "vi": "bố mẹ",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/7parents_1.jpg",
+      "img": "",
+      "desc": "I live with my ______ and my younger brother.",
+      "promptB1": "My ______ are buying new furniture for our living room this weekend.",
+      "hintNuance": "Your mother and father together (plural noun).",
+      "examples": [
+        "I live with my parents and younger brother.",
+        "My parents love cooking together in the kitchen.",
+        "Both of my parents work near the city center."
+      ],
+      "note": "Luôn thêm 's' khi nói chung cả bố và mẹ ('parents')."
+    },
+    {
+      "id": "lgh_8",
+      "format": "cloze",
+      "word": "flat",
+      "ipa": "/flæt/",
+      "pos": "noun",
+      "vi": "căn hộ",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/8flat_1.jpg",
+      "img": "apartment",
+      "desc": "We are moving to a new ______ on the 8th floor next month!",
+      "promptB1": "In British English, an apartment inside a tall building is called a ______.",
+      "hintNuance": "British English synonym for 'apartment' (4 letters).",
+      "examples": [
+        "We are moving to a flat next month!",
+        "Their flat has two bedrooms and a sunny balcony.",
+        "Living in a city flat is very convenient because shops are nearby."
+      ],
+      "note": "Đồng nghĩa với 'apartment' (căn hộ)."
+    },
+    {
+      "id": "lgh_9",
+      "format": "cloze",
+      "word": "aunt",
+      "ipa": "/ɑːnt/",
+      "pos": "noun",
+      "vi": "dì/ cô/ bác gái",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/9aunt.jpg",
+      "img": "",
+      "desc": "My mother's sister is my ______. She lives near our house.",
+      "promptB1": "My ______ has a daughter named Vy, who is my favorite cousin.",
+      "hintNuance": "The sister of your father or mother, or the wife of your uncle.",
+      "examples": [
+        "My aunt lives near there.",
+        "My aunt has a daughter named Vy.",
+        "Every Sunday, we visit my aunt's house for lunch."
+      ],
+      "note": "Phân biệt chính tả: 'aunt' (cô/dì) khác với 'ant' (con kiến)."
+    },
+    {
+      "id": "lgh_10",
+      "format": "cloze",
+      "word": "cousin",
+      "ipa": "/ˈkʌzn/",
+      "pos": "noun",
+      "vi": "anh/ chị/ em họ",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/10cousin.jpg",
+      "img": "",
+      "desc": "My aunt's son is my ______. I love playing chess with him.",
+      "promptB1": "My ______'s dad is my uncle, and we go to the same secondary school.",
+      "hintNuance": "The child of your aunt or uncle.",
+      "examples": [
+        "I can play with my cousin.",
+        "My cousin lives in a big flat in Da Nang.",
+        "Every summer holiday, my cousin stays in our spare bedroom."
+      ],
+      "note": "Dùng chung cho cả anh, chị và em họ."
+    },
+    {
+      "id": "lgh_11",
+      "format": "cloze",
+      "word": "living room",
+      "ipa": "/ˈlɪvɪŋ ruːm/",
+      "pos": "noun",
+      "vi": "phòng khách",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/11living-room.jpg",
+      "img": "living_room",
+      "desc": "There is a big sofa and a television in our ______.",
+      "promptB1": "Every evening after dinner, my whole family chats and watches TV in the ______.",
+      "hintNuance": "The main room where a family relaxes and welcomes guests (2 words).",
+      "examples": [
+        "There is a living room.",
+        "There are two family photos on the living room wall.",
+        "Our living room is bright because it has a huge window."
+      ],
+      "note": "Viết tách 2 từ ('living room')."
+    },
+    {
+      "id": "lgh_12",
+      "format": "cloze",
+      "word": "bedroom",
+      "ipa": "/ˈbedruːm/",
+      "pos": "noun",
+      "vi": "phòng ngủ",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/12bedroom.jpg",
+      "img": "bedroom",
+      "desc": "There is a soft bed, a desk, and a wardrobe in my ______.",
+      "promptB1": "Don't forget we need two new lamps for my ______ before winter.",
+      "hintNuance": "The room where you sleep at night.",
+      "examples": [
+        "There's a bedroom.",
+        "My bedroom is next to the bathroom.",
+        "I love reading comic books in my quiet bedroom every evening."
+      ],
+      "note": "Viết liền 1 từ ('bedroom')."
+    },
+    {
+      "id": "lgh_13",
+      "format": "cloze",
+      "word": "kitchen",
+      "ipa": "/ˈkɪtʃɪn/",
+      "pos": "noun",
+      "vi": "phòng bếp",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/13kitchen.jpg",
+      "img": "kitchen",
+      "desc": "Mum is cooking dinner in the ______.",
+      "promptB1": "There is a modern fridge, a sink, and a dishwasher in our ______.",
+      "hintNuance": "The room where your family prepares and cooks meals.",
+      "examples": [
+        "There's a kitchen in my house.",
+        "Mum is cooking dinner in the kitchen.",
+        "My grandfather likes the kitchen the best because it always smells delicious."
+      ],
+      "note": "Đừng nhầm chính tả với 'chicken' (con gà)."
+    },
+    {
+      "id": "lgh_14",
+      "format": "cloze",
+      "word": "bathroom",
+      "ipa": "/ˈbæθ.rʊm/",
+      "pos": "noun",
+      "vi": "phòng tắm",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/14bathrooms.jpg",
+      "img": "bathroom",
+      "desc": "Every morning, I brush my teeth and wash my face in the ______.",
+      "promptB1": "Our house has a clean ______ with a shower, a sink, and a mirror.",
+      "hintNuance": "The room with a shower, bath, sink, and toilet.",
+      "examples": [
+        "There are two bathrooms.",
+        "I have one toilet in my bathroom.",
+        "Please hang your wet towel neatly in the bathroom after your shower."
+      ],
+      "note": "Khác với 'bath' (chỉ cái bồn tắm)."
+    },
+    {
+      "id": "lgh_15",
+      "format": "cloze",
+      "word": "buy",
+      "ipa": "/baɪ/",
+      "pos": "verb",
+      "vi": "mua",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/15buy.jpg",
+      "img": "",
+      "desc": "Let's go to the department store to ______ a new lamp.",
+      "promptB1": "Where did your parents ______ that wooden chest of drawers?",
+      "hintNuance": "To pay money to get something from a shop (3 letters).",
+      "examples": [
+        "Where did you buy them?",
+        "Let's go to the department store to buy one.",
+        "My parents want to buy some new pillows for the sofa."
+      ],
+      "note": "Đồng âm với 'by' (bởi) và 'bye' (tạm biệt) — chú ý chính tả!"
+    },
+    {
+      "id": "lgh_16",
+      "format": "cloze",
+      "word": "house",
+      "ipa": "/haʊs/",
+      "pos": "noun",
+      "vi": "nhà",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/16house.jpg",
+      "img": "",
+      "desc": "There is a small garden in front of my grandmother's ______.",
+      "promptB1": "Nam's ______ is small, but every room inside is neat and comfortable.",
+      "hintNuance": "A building where a family lives.",
+      "examples": [
+        "In the department store near our house.",
+        "My grandmother's house is in Hanoi.",
+        "We want to draw our own strange house for the English project."
+      ],
+      "note": "Số nhiều 'houses' phát âm là /ˈhaʊzɪz/."
+    },
+    {
+      "id": "lgh_17",
+      "format": "cloze",
+      "word": "lamp",
+      "ipa": "/læmp/",
+      "pos": "noun",
+      "vi": "đèn",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/17lamps.jpg",
+      "img": "",
+      "desc": "Please turn on the ______ on my study desk so I can read clearly.",
+      "promptB1": "The sleepy cat is sitting right under the ______ next to the chair.",
+      "hintNuance": "A device that gives light on a desk or beside a bed.",
+      "examples": [
+        "Don't forget we need two lamps for my bedroom.",
+        "The cat is under the lamp.",
+        "There is a warm yellow lamp on the small table next to my bed."
+      ],
+      "note": "Không nhầm 'lamp' (cái đèn) với 'lamb' (con cừu non)."
+    },
+    {
+      "id": "lgh_18",
+      "format": "cloze",
+      "word": "sink",
+      "ipa": "/sɪŋk/",
+      "pos": "noun",
+      "vi": "bồn rửa",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/18sinks.jpg",
+      "img": "sink",
+      "desc": "Wash your hands with soap in the ______ before dinner.",
+      "promptB1": "Don't leave dirty bowls piled up in the kitchen ______ after lunch.",
+      "hintNuance": "A basin with a water tap in the kitchen or bathroom.",
+      "examples": [
+        "My room has two sinks.",
+        "The cat is sitting next to the sink.",
+        "There are some clean bowls drying next to the kitchen sink."
+      ],
+      "note": "Phát âm /sɪŋk/, khác với 'think'."
+    },
+    {
+      "id": "lgh_19",
+      "format": "cloze",
+      "word": "dishwasher",
+      "ipa": "/ˈdɪʃwɒʃə(r)/",
+      "pos": "noun",
+      "vi": "máy rửa bát",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/295183457-350343233962738-5416501563078578716-n.jpg",
+      "img": "dishwasher",
+      "desc": "We wash dirty dishes and plates in the ______.",
+      "promptB1": "After a big family meal, we put all the dirty bowls and plates into the ______.",
+      "hintNuance": "An electric kitchen machine that washes plates and bowls.",
+      "examples": [
+        "I have a dishwasher in my kitchen.",
+        "We wash dirty dishes and plates in the dishwasher.",
+        "Our new dishwasher saves my parents a lot of time after dinner."
+      ],
+      "note": "Dễ nhầm với 'washing machine' (máy giặt quần áo)."
+    },
+    {
+      "id": "lgh_20",
+      "format": "cloze",
+      "word": "chest of drawers",
+      "ipa": "/ˌtʃest əv ˈdrɔːrz/",
+      "pos": "noun",
+      "vi": "tủ có ngăn kéo",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/294796365-280020671005243-1410679913039728799-n.jpg",
+      "img": "chest_of_drawers",
+      "desc": "I keep my folded socks and T-shirts inside the wooden ______ in my bedroom.",
+      "promptB1": "You hang coats in a wardrobe, but you store folded clothes in a ______ (3 words).",
+      "hintNuance": "A 3-word piece of furniture with sliding boxes for clothes.",
+      "examples": [
+        "I have one chest of drawers in my room.",
+        "There is a brown chest of drawers next to my bed.",
+        "Your warm winter socks are inside the top box of the chest of drawers."
+      ],
+      "note": "Luôn có 's' ở cuối từ 'drawers'."
+    },
+    {
+      "id": "lgh_21",
+      "format": "cloze",
+      "word": "fridge",
+      "ipa": "/frɪdʒ/",
+      "pos": "noun",
+      "vi": "tủ lạnh",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/294974667-763570334770764-7573457640968067345-n.jpg",
+      "img": "fridge",
+      "desc": "The milk and fruit are cold because they are inside the ______.",
+      "promptB1": "Put the fresh vegetables and cold drinks back into the ______ right away.",
+      "hintNuance": "A tall cold kitchen machine that keeps food fresh.",
+      "examples": [
+        "I have a fridge in my living room.",
+        "The milk and fruit are cold because they are inside the fridge.",
+        "There isn't much milk left in the kitchen fridge today."
+      ],
+      "note": "Chú ý chữ 'd' trước 'ge' ('fridge')."
+    },
+    {
+      "id": "lgh_22",
+      "format": "cloze",
+      "word": "picture",
+      "ipa": "/ˈpɪktʃə(r)/",
+      "pos": "noun",
+      "vi": "bức tranh",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/22picture.jpg",
+      "img": "",
+      "desc": "How about hanging a colorful ______ on the living room wall?",
+      "promptB1": "There is a lovely ______ of Ha Long Bay between the two clocks.",
+      "hintNuance": "A painting, drawing, or photograph hung on a wall.",
+      "examples": [
+        "I have a picture in my living room.",
+        "How about putting a picture on the wall?",
+        "The picture is hanging right between the two round clocks."
+      ],
+      "note": "Phát âm /ˈpɪktʃə(r)/."
+    },
+    {
+      "id": "lgh_23",
+      "format": "cloze",
+      "word": "hall",
+      "ipa": "/hɔːl/",
+      "pos": "noun",
+      "vi": "hành lang",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/23hall.jpg",
+      "img": "hall",
+      "desc": "Walk through the front door into the long ______ to reach the stairs.",
+      "promptB1": "Leave your muddy shoes neatly in the ______ before entering the living room.",
+      "hintNuance": "The entrance passage connecting rooms inside a house.",
+      "examples": [
+        "There is a meeting room down the hall from my office.",
+        "There is a red carpet in the hall.",
+        "She walked down the hall and opened the door to her bedroom."
+      ],
+      "note": "2 chữ 'l' ('hall'), khác với 'wall' (bức tường)."
+    },
+    {
+      "id": "lgh_24",
+      "format": "cloze",
+      "word": "toilet",
+      "ipa": "/ˈtɔɪlət/",
+      "pos": "noun",
+      "vi": "nhà vệ sinh",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/24toilet.jpg",
+      "img": "",
+      "desc": "There is a sink, a shower, and one ______ in our bathroom.",
+      "promptB1": "Every floor in this small hotel has its own clean ______ and shower.",
+      "hintNuance": "A bathroom fixture or restroom.",
+      "examples": [
+        "I have one toilet in my bathroom.",
+        "The toilet in our house is always clean.",
+        "There is a small window right above the toilet in the bathroom."
+      ],
+      "note": "Viết đúng thứ tự nguyên âm 'oi' ('toilet')."
+    },
+    {
+      "id": "lgh_25",
+      "format": "cloze",
+      "word": "sofa",
+      "ipa": "/ˈsəʊfə/",
+      "pos": "noun",
+      "vi": "ghế sofa",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/25sofa.jpg",
+      "img": "sofa",
+      "desc": "Three people can sit comfortably together on the soft ______ in front of the TV.",
+      "promptB1": "An armchair is for one person, whereas a long ______ fits the whole family.",
+      "hintNuance": "A long, soft seat in the living room.",
+      "examples": [
+        "My house has two sofas.",
+        "I have a sofa and a television.",
+        "There are three colorful pillows on our living room sofa."
+      ],
+      "note": "Khác với 'armchair' (ghế bành 1 người)."
+    },
+    {
+      "id": "lgh_26",
+      "format": "cloze",
+      "word": "television",
+      "ipa": "/ˈtelɪvɪʒn/",
+      "pos": "noun",
+      "vi": "tivi, truyền hình, vô tuyến",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/26television.jpg",
+      "img": "",
+      "desc": "Our family watches cartoons and the evening news on the ______.",
+      "promptB1": "There is a large ______ on the wall opposite our living room sofa.",
+      "hintNuance": "The full word for 'TV'.",
+      "examples": [
+        "I have a sofa and a television.",
+        "My brother has a television in his room.",
+        "We don't watch television late at night on school days."
+      ],
+      "note": "Viết tắt thông dụng là 'TV'."
+    },
+    {
+      "id": "lgh_27",
+      "format": "cloze",
+      "word": "grandmother",
+      "ipa": "/ˈɡrænmʌðə(r)/",
+      "pos": "noun",
+      "vi": "bà (nội/ ngoại)",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/27grandmother.jpg",
+      "img": "",
+      "desc": "My mother's mother is my ______. Her house is in Ha Noi.",
+      "promptB1": "Every Lunar New Year, we visit our ______ and help her decorate the house.",
+      "hintNuance": "The mother of your father or mother.",
+      "examples": [
+        "My grandmother's house is in Hanoi.",
+        "My grandmother bakes delicious cakes in the kitchen.",
+        "We love listening to old stories from our grandmother on Sundays."
+      ],
+      "note": "Cũng hay gọi thân mật là 'grandma'."
+    },
+    {
+      "id": "lgh_28",
+      "format": "cloze",
+      "word": "desk",
+      "ipa": "/desk/",
+      "pos": "noun",
+      "vi": "bàn có ngăn kéo",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/28desk.jpg",
+      "img": "",
+      "desc": "I do my English homework every evening at my study ______.",
+      "promptB1": "There is a computer, a lamp, and a stack of notebooks on my sister's ______.",
+      "hintNuance": "A table with drawers where you study or work.",
+      "examples": [
+        "This is my sister's desk.",
+        "My study desk is next to the window.",
+        "Keep your school books neat on your desk after studying."
+      ],
+      "note": "Khác 'table' (bàn ăn/bàn chung không ngăn kéo)."
+    },
+    {
+      "id": "lgh_29",
+      "format": "cloze",
+      "word": "uncle",
+      "ipa": "/ˈʌŋkl/",
+      "pos": "noun",
+      "vi": "chú/ cậu/ bác trai",
+      "imageUrl": "",
+      "img": "",
+      "desc": "My cousin's dad is my ______. He lives near our house.",
+      "promptB1": "My father's younger brother is my ______, and he is a great cook.",
+      "hintNuance": "The brother of your father or mother, or the husband of your aunt.",
+      "examples": [
+        "My cousin's dad is my uncle.",
+        "My uncle lives in a big town house.",
+        "Next Sunday, my uncle and aunt are coming to our house for dinner."
+      ],
+      "note": "Đuôi '-cle' ('uncle'), không viết 'unkle'."
+    },
+    {
+      "id": "lgh_30",
+      "format": "cloze",
+      "word": "small",
+      "ipa": "/smɔːl/",
+      "pos": "adjective",
+      "vi": "nhỏ",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/30small.jpg",
+      "img": "",
+      "desc": "Nam's house isn't big; it is quite ______, with only two rooms.",
+      "promptB1": "Even though my bedroom is ______, it feels very bright and comfortable.",
+      "hintNuance": "Not large in size (opposite of 'big').",
+      "examples": [
+        "Nam's house is small.",
+        "There is a small clock on my desk.",
+        "My family lives in a small but very tidy apartment."
+      ],
+      "note": "Trái nghĩa với 'big' hoặc 'large'."
+    },
+    {
+      "id": "lgh_31",
+      "format": "cloze",
+      "word": "mum",
+      "ipa": "/mʌm/",
+      "pos": "noun",
+      "vi": "mẹ",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0816/mom.png",
+      "img": "",
+      "desc": "______, are you home? I'm back from school!",
+      "promptB1": "My ______ puts all the clean bowls and chopsticks into the kitchen cupboard.",
+      "hintNuance": "Friendly British English word for 'mother' (3 letters).",
+      "examples": [
+        "Mum, are you home?",
+        "Mum is cooking dinner in the kitchen.",
+        "My mum always keeps our living room neat and welcoming."
+      ],
+      "note": "Anh–Anh viết 'mum', Anh–Mỹ viết 'mom'."
+    },
+    {
+      "id": "lgh_32",
+      "format": "cloze",
+      "word": "chopsticks",
+      "ipa": "/ˈtʃɒpstɪks/",
+      "pos": "noun",
+      "vi": "đôi đũa",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/32chopsticks.jpg",
+      "img": "",
+      "desc": "In Viet Nam, we usually eat rice and noodles with a pair of ______.",
+      "promptB1": "I have just bought these new ceramic bowls and wooden ______ for the dining room.",
+      "hintNuance": "Two thin wooden or bamboo sticks used for eating Asian food.",
+      "examples": [
+        "I have bought these new bowls and chopsticks.",
+        "Put the bowls and chopsticks on the dining table.",
+        "My little brother is learning how to hold chopsticks properly."
+      ],
+      "note": "Thường dùng ở dạng số nhiều có 's' ('chopsticks')."
+    },
+    {
+      "id": "lgh_33",
+      "format": "cloze",
+      "word": "bowl",
+      "ipa": "/bəʊl/",
+      "pos": "noun",
+      "vi": "bát",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/33bowl.jpg",
+      "img": "",
+      "desc": "Please pass me a clean ______ so I can have some hot noodle soup.",
+      "promptB1": "Put the fruit in that round glass ______ in the middle of the table.",
+      "hintNuance": "A deep round dish used for soup, rice, or cereal.",
+      "examples": [
+        "My house has a lot of bowls.",
+        "There is a bowl of hot soup on the table.",
+        "After dinner, we wash every plate and bowl in the dishwasher."
+      ],
+      "note": "Không nhầm chính tả với 'ball' (quả bóng)."
+    },
+    {
+      "id": "lgh_34",
+      "format": "cloze",
+      "word": "on",
+      "ipa": "/ɒn/",
+      "pos": "preposition",
+      "vi": "ở trên",
+      "imageUrl": "https://media.istockphoto.com/id/1201056222/photo/cat-on-armchair.jpg?s=612x612&w=0&k=20&c=Td3e7QEH5qKaNqEQSKL7hgmVLQFcr27Da1a6C-6Xhoc=",
+      "img": "",
+      "desc": "The grey cat is sitting ______ the chair.",
+      "promptB1": "The grey cat is sitting ______ the chair.",
+      "hintNuance": "Touching and supported by the top surface of something (2 letters).",
+      "examples": [
+        "The dog is on the chair.",
+        "The school bag is on the table.",
+        "There are two family photos on the living room wall."
+      ],
+      "note": "Dùng cho bề mặt (on the table, on the wall).",
+      "lockedPrompt": true,
+      "imageCaption": "A grey cat sitting on a grey armchair."
+    },
+    {
+      "id": "lgh_35",
+      "format": "cloze",
+      "word": "in front of",
+      "ipa": "/ɪn frʌnt əv/",
+      "pos": "preposition",
+      "vi": "ở trước",
+      "imageUrl": "https://images.pexels.com/photos/38347544/pexels-photo-38347544/free-photo-of-happy-dog-sitting-on-rustic-wooden-porch.jpeg?cs=tinysrgb&dpr=1&w=500",
+      "img": "",
+      "desc": "The happy dog is sitting ______ the front door of the house.",
+      "promptB1": "The happy dog is sitting ______ the front door of the house.",
+      "hintNuance": "Directly ahead of something (3 words; opposite of 'behind').",
+      "examples": [
+        "The dog is in front of the house.",
+        "The cat is in front of the computer.",
+        "There is a sunny swimming pool in front of the house."
+      ],
+      "note": "Nhớ viết đủ 3 từ 'in front of'.",
+      "lockedPrompt": true,
+      "imageCaption": "A happy dog sitting in front of the wooden front door of a house."
+    },
+    {
+      "id": "lgh_36",
+      "format": "cloze",
+      "word": "between",
+      "ipa": "/bɪˈtwiːn/",
+      "pos": "preposition",
+      "vi": "ở giữa",
+      "imageUrl": "https://st.hzcdn.com/simgs/dc22287b0a6e3a02_9-3252/_.jpg",
+      "img": "",
+      "desc": "The fireplace is ______ the two white chairs.",
+      "promptB1": "The fireplace is ______ the two white chairs.",
+      "hintNuance": "In the middle space separating two things.",
+      "examples": [
+        "The cat is between the lamp and the chair.",
+        "My study desk is between the bed and the window.",
+        "The picture is hanging between the two clocks."
+      ],
+      "note": "Thường đi với cấu trúc 'between A and B'.",
+      "lockedPrompt": true,
+      "imageCaption": "A fireplace located between two white armchairs in a living room."
+    },
+    {
+      "id": "lgh_37",
+      "format": "cloze",
+      "word": "under",
+      "ipa": "/ˈʌndə(r)/",
+      "pos": "preposition",
+      "vi": "ở dưới",
+      "imageUrl": "https://media.istockphoto.com/id/2147678275/photo/cute-cat-in-the-living-room.jpg?s=612x612&w=0&k=20&c=LWPgDMTKCBKeZFd6HptYwp4Ii4oFCa4RraRGJHcf4DA=",
+      "img": "",
+      "desc": "The cat is sitting ______ the table.",
+      "promptB1": "The cat is sitting ______ the table.",
+      "hintNuance": "Directly below or beneath something.",
+      "examples": [
+        "The cat is under the lamp.",
+        "The cap is under the pillow.",
+        "I put my bag under the bed before going to sleep."
+      ],
+      "note": "Trái nghĩa với 'on' / 'above'.",
+      "lockedPrompt": true,
+      "imageCaption": "A black-and-white cat sitting under a small living room table."
+    },
+    {
+      "id": "lgh_38",
+      "format": "cloze",
+      "word": "wall",
+      "ipa": "/wɔːl/",
+      "pos": "noun",
+      "vi": "tường",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/38wall.jpg",
+      "img": "",
+      "desc": "How about putting a family photo on the ______?",
+      "promptB1": "My bedroom ______ is painted light blue, with two posters next to the clock.",
+      "hintNuance": "The upright flat surface that forms the sides of a room.",
+      "examples": [
+        "How about putting a picture on the wall?",
+        "There are two family photos on the wall.",
+        "There is an air-conditioner high up on the bedroom wall."
+      ],
+      "note": "Khác với 'hall' (hành lang)."
+    },
+    {
+      "id": "lgh_39",
+      "format": "cloze",
+      "word": "department store",
+      "ipa": "/dɪˈpɑːrt.mənt ˌstɔːr/",
+      "pos": "noun",
+      "vi": "cửa hàng bách hóa",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/294865400-548301433746947-1063235573889733521-n.jpg",
+      "img": "department_store",
+      "desc": "Let's go to the ______ near our house to buy new lamps and pillows.",
+      "promptB1": "You can buy clothes, toys, and home items under one giant roof at a ______ (2 words).",
+      "hintNuance": "A very large shop divided into many sections (2 words).",
+      "examples": [
+        "Let's go to the department store to buy one.",
+        "There is a big department store near our house.",
+        "My family visits the department store every Sunday afternoon."
+      ],
+      "note": "Viết tách 2 từ ('department store')."
+    },
+    {
+      "id": "lgh_40",
+      "format": "cloze",
+      "word": "school bag",
+      "ipa": "/ˈskuːl.bæɡ/",
+      "pos": "noun",
+      "vi": "cái cặp",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/40school-bag.jpg",
+      "img": "",
+      "desc": "I pack my textbooks and pencil case into my ______ every evening.",
+      "promptB1": "My heavy ______ is sitting on the table next to my computer (2 words).",
+      "hintNuance": "The bag you carry books in to school (2 words).",
+      "examples": [
+        "The school bag is on the table.",
+        "My school bag is under the bed.",
+        "Don't forget to put your English notebook in your school bag."
+      ],
+      "note": "Có thể viết tách 'school bag' hoặc liền 'schoolbag'."
+    },
+    {
+      "id": "lgh_41",
+      "format": "cloze",
+      "word": "clock",
+      "ipa": "/klɑːk/",
+      "pos": "noun",
+      "vi": "đồng hồ treo tường",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/294877895-1089320141674135-5818652630641562102-n.jpg",
+      "img": "",
+      "desc": "Look at the round ______ on the wall to check what time it is.",
+      "promptB1": "There is a round ______ on the wall showing the exact time.",
+      "hintNuance": "A device on a wall or table that tells the time.",
+      "examples": [
+        "The picture is between the clocks.",
+        "There is a big round clock on the living room wall.",
+        "My alarm clock wakes me up at six every morning."
+      ],
+      "note": "Phân biệt: 'clock' (đồng hồ treo tường/để bàn), 'watch' (đồng hồ đeo tay)."
+    },
+    {
+      "id": "lgh_42",
+      "format": "cloze",
+      "word": "computer",
+      "ipa": "/kəmˈpjuːtə(r)/",
+      "pos": "noun",
+      "vi": "máy tính",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/42computer.png",
+      "img": "",
+      "desc": "I use the ______ on my desk to study English online.",
+      "promptB1": "Our playful cat loves sitting right in front of the ______ screen.",
+      "hintNuance": "An electronic machine with a screen and keyboard.",
+      "examples": [
+        "The cat is in front of the computer.",
+        "There is a new computer on my study desk.",
+        "My sister uses her computer to draw pictures for school projects."
+      ],
+      "note": "Chú ý âm tiết thứ 2 đọc mạnh: /kəmˈpjuːtə(r)/."
+    },
+    {
+      "id": "lgh_43",
+      "format": "cloze",
+      "word": "pillow",
+      "ipa": "/ˈpɪləʊ/",
+      "pos": "noun",
+      "vi": "gối",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/43pillow.jpg",
+      "img": "",
+      "desc": "I rest my head on a soft white ______ when I go to sleep.",
+      "promptB1": "Haha! Your missing blue cap was hiding under the ______ all along.",
+      "hintNuance": "A soft cushion you put your head on in bed.",
+      "examples": [
+        "The cap is under the pillow.",
+        "There are two soft pillows on my bed.",
+        "My mother bought three colorful pillows for the living room sofa."
+      ],
+      "note": "2 chữ 'l' ('pillow')."
+    },
+    {
+      "id": "lgh_44",
+      "format": "cloze",
+      "word": "window",
+      "ipa": "/ˈwɪndəʊ/",
+      "pos": "noun",
+      "vi": "cửa sổ",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/44window_1.jpg",
+      "img": "",
+      "desc": "Please open the ______ to let fresh air and sunlight into the room.",
+      "promptB1": "My study desk stands right next to the big ______ overlooking the garden.",
+      "hintNuance": "A glass opening in a wall that lets in light and air.",
+      "examples": [
+        "There is a big window in this room.",
+        "My desk is between the bed and the window.",
+        "Every morning, I open the bedroom window to hear the birds sing."
+      ],
+      "note": "Kết thúc bằng '-ow' ('window')."
+    },
+    {
+      "id": "lgh_45",
+      "format": "cloze",
+      "word": "middle",
+      "ipa": "/ˈmɪdl/",
+      "pos": "noun",
+      "vi": "ở giữa",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/45middle.png",
+      "img": "",
+      "desc": "There is a table in the ______ of the room.",
+      "promptB1": "There is a table in the ______ of the room.",
+      "hintNuance": "The center point of a space (used in 'in the ______ of').",
+      "examples": [
+        "A table in the middle of the room.",
+        "There is a big sofa in the middle of our living room.",
+        "A round dining table stands in the middle of the room with six chairs."
+      ],
+      "note": "Thường dùng cụm 'in the middle of' (ở chính giữa của...).",
+      "lockedPrompt": true,
+      "imageCaption": "A table in the middle of a room (Loigiaihay 45middle.png: 'A table in the middle of the room.')"
+    },
+    {
+      "id": "lgh_46",
+      "format": "cloze",
+      "word": "family",
+      "ipa": "/ˈfæməli/",
+      "pos": "noun",
+      "vi": "gia đình",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/46family.jpg",
+      "img": "",
+      "desc": "There are four people in my ______: my parents, my sister, and me.",
+      "promptB1": "There are two smiling ______ photos hanging on our living room wall.",
+      "hintNuance": "Parents, children, and relatives living together.",
+      "examples": [
+        "There are two family photos on the wall.",
+        "There are four people in my family.",
+        "Every evening, my whole family eats dinner together happily."
+      ],
+      "note": "Số nhiều đổi 'y' thành 'ies' ('families')."
+    },
+    {
+      "id": "lgh_47",
+      "format": "cloze",
+      "word": "letter",
+      "ipa": "/ˈletə(r)/",
+      "pos": "noun",
+      "vi": "bức thư",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/47letter.jpg",
+      "img": "",
+      "desc": "Is Nick sending an email or a handwritten ______ to his friend?",
+      "promptB1": "My cousin in Da Lat wrote me a long ______ about his strange hotel room.",
+      "hintNuance": "A written message sent on paper in an envelope.",
+      "examples": [
+        "Is it an email or a letter?",
+        "I received a nice letter from my cousin.",
+        "She wrote a short letter to describe her new apartment."
+      ],
+      "note": "2 chữ 't' ('letter')."
+    },
+    {
+      "id": "lgh_48",
+      "format": "cloze",
+      "word": "who",
+      "ipa": "/huː/",
+      "pos": "pronoun",
+      "vi": "ai",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0816/who.jpg",
+      "img": "",
+      "desc": "______ is Nick staying in Da Lat with? — With his parents.",
+      "promptB1": "______ likes the kitchen the best in your family? — My grandfather!",
+      "hintNuance": "Question word used to ask about a person (3 letters).",
+      "examples": [
+        "Who is Nick in Da Lat with?",
+        "Who lives in that big townhouse?",
+        "Who helped you decorate your bedroom wall?"
+      ],
+      "note": "Âm 'w' câm, phát âm /huː/."
+    },
+    {
+      "id": "lgh_49",
+      "format": "cloze",
+      "word": "hotel",
+      "ipa": "/həʊˈtel/",
+      "pos": "noun",
+      "vi": "khách sạn",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/49hotel.jpg",
+      "img": "",
+      "desc": "Nick is staying at the Crazy House ______ in Da Lat during his holiday.",
+      "promptB1": "How many themed rooms are there in that famous ______?",
+      "hintNuance": "A building where travellers pay to stay in rooms.",
+      "examples": [
+        "How many rooms are there in the hotel?",
+        "We stayed in a cozy hotel in Da Lat.",
+        "Every room in the Crazy House hotel has a different animal theme."
+      ],
+      "note": "Trọng âm rơi vào âm tiết thứ 2: /həʊˈtel/."
+    },
+    {
+      "id": "lgh_50",
+      "format": "cloze",
+      "word": "put",
+      "ipa": "/pʊt/",
+      "pos": "verb",
+      "vi": "để, đặt",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0816/put.jpg",
+      "img": "",
+      "desc": "I always ______ my school bag under my desk after coming home.",
+      "promptB1": "Where should we ______ this new lamp? Next to the sofa or on the desk?",
+      "hintNuance": "To move or place something in a particular spot (3 letters).",
+      "examples": [
+        "I put my bag under the bed.",
+        "Please put the clean bowls in the cupboard.",
+        "How about putting a colorful picture on the bedroom wall?"
+      ],
+      "note": "Quá khứ vẫn là 'put' (put – put – put)."
+    },
+    {
+      "id": "lgh_51",
+      "format": "cloze",
+      "word": "wardrobe",
+      "ipa": "/ˈwɔːdrəʊb/",
+      "pos": "noun",
+      "vi": "tủ quần áo",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/51wardrobe.jpg",
+      "img": "wardrobe",
+      "desc": "Please hang your clean school uniform inside the tall ______.",
+      "promptB1": "There is a wooden ______ next to the window where I keep all my jackets.",
+      "hintNuance": "A tall bedroom cabinet for hanging clothes.",
+      "examples": [
+        "There's a wardrobe.",
+        "My clean uniforms are hanging in the wardrobe.",
+        "There is a tall brown wardrobe next to my bed."
+      ],
+      "note": "Không nhầm với 'cupboard' (tủ bát đĩa trong bếp)."
+    },
+    {
+      "id": "lgh_52",
+      "format": "cloze",
+      "word": "shark",
+      "ipa": "/ʃɑːk/",
+      "pos": "noun",
+      "vi": "cá mập",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/52shark.jpg",
+      "img": "",
+      "desc": "A ______ is a large ocean fish with sharp teeth.",
+      "promptB1": "In the ocean, a ______ is a fast predator with sharp teeth.",
+      "hintNuance": "A large sea creature with sharp teeth (appears in Unit 2 Skills 1).",
+      "examples": [
+        "There's a big shark at the door.",
+        "My brother drew a funny blue shark on his poster.",
+        "In Nick's hotel room, there is a giant wooden shark near the door."
+      ],
+      "note": "Âm 'sh' cong môi (/ʃɑːk/)."
+    },
+    {
+      "id": "lgh_53",
+      "format": "cloze",
+      "word": "people",
+      "ipa": "/ˈpiːpl/",
+      "pos": "noun",
+      "vi": "người",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/292605595-1006081316757442-7796382001773837141-n.jpg",
+      "img": "",
+      "desc": "There are four ______ in my family.",
+      "promptB1": "How many ______ live in your grandparents' country house?",
+      "hintNuance": "Plural noun for 'person' (never add '-s').",
+      "examples": [
+        "There are four people in my family.",
+        "Many people visit the department store on weekends.",
+        "Five people can sit comfortably around our dining room table."
+      ],
+      "note": "Danh từ số nhiều bất quy tắc — KHÔNG thêm 's' và đi với 'There are'."
+    },
+    {
+      "id": "lgh_54",
+      "format": "cloze",
+      "word": "brother",
+      "ipa": "/ˈbrʌðə(r)/",
+      "pos": "noun",
+      "vi": "anh/ em trai",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/54brother.jpg",
+      "img": "",
+      "desc": "My older ______ has a small television in his bedroom.",
+      "promptB1": "I live with my parents and my younger ______, who loves building Lego houses.",
+      "hintNuance": "A boy or man who has the same parents as you.",
+      "examples": [
+        "My brother has a TV.",
+        "I live with my parents and younger brother.",
+        "My older brother always helps me tidy up my bookshelf."
+      ],
+      "note": "Phát âm âm /ð/ ở giữa ('brother')."
+    },
+    {
+      "id": "lgh_55",
+      "format": "cloze",
+      "word": "bookshelf",
+      "ipa": "/ˈbʊkʃelf/",
+      "pos": "noun",
+      "vi": "giá sách",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/55bookshelf.jpg",
+      "img": "",
+      "desc": "There are many picture books on the ______ above my desk.",
+      "promptB1": "She has a tall wooden ______ filled with English stories and comic books.",
+      "hintNuance": "A piece of furniture with flat boards for holding books.",
+      "examples": [
+        "She has a big bookshelf.",
+        "There are many picture books on the bookshelf above my desk.",
+        "Our dog loves hiding behind the wooden bookshelf."
+      ],
+      "note": "Số nhiều đổi 'f' thành 'ves' ('bookshelves')."
+    },
+    {
+      "id": "lgh_56",
+      "format": "cloze",
+      "word": "grandfather",
+      "ipa": "/ˈɡrænfɑːðə(r)/",
+      "pos": "noun",
+      "vi": "ông (nội/ ngoại)",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/294767551-374511141453279-7582287225694529481-n.jpg",
+      "img": "",
+      "desc": "My father's dad is my ______. He likes the kitchen the best!",
+      "promptB1": "My ______ sits in his favorite armchair reading the newspaper every morning.",
+      "hintNuance": "The father of your father or mother.",
+      "examples": [
+        "My grandfather likes the kitchen the best.",
+        "My grandfather grows flowers in front of our house.",
+        "Every Sunday, my grandfather tells us fun stories in the living room."
+      ],
+      "note": "Cũng hay gọi thân mật là 'grandpa'."
+    },
+    {
+      "id": "lgh_57",
+      "format": "cloze",
+      "word": "daughter",
+      "ipa": "/ˈdɔːtə(r)/",
+      "pos": "noun",
+      "vi": "con gái (ruột)",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/294680993-458614899136913-6096536479387565573-n.jpg",
+      "img": "",
+      "desc": "My aunt has a little ______ named Vy.",
+      "promptB1": "Mrs. Hoa's ______ is a bright Grade 6 student who loves drawing houses.",
+      "hintNuance": "Someone's female child.",
+      "examples": [
+        "My aunt has a daughter named Vy.",
+        "Their daughter has a tidy pink bedroom.",
+        "My uncle and aunt have one son and one daughter."
+      ],
+      "note": "Cụm 'gh' câm, phát âm /ˈdɔːtə(r)/."
+    },
+    {
+      "id": "lgh_58",
+      "format": "cloze",
+      "word": "draw",
+      "ipa": "/drɔː/",
+      "pos": "verb",
+      "vi": "vẽ",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/58draw.jpg",
+      "img": "",
+      "desc": "For our Unit 2 project, let's ______ our own strange house with colored pencils!",
+      "promptB1": "Can you ______ a map of your dream bedroom and label all the furniture?",
+      "hintNuance": "To make a picture using a pencil or pen (4 letters).",
+      "examples": [
+        "Draw your own strange house.",
+        "I love to draw pictures of tree houses.",
+        "In Art class, we draw our favorite rooms and share them with friends."
+      ],
+      "note": "Khác 'drawer' (ngăn kéo)."
+    },
+    {
+      "id": "lgh_59",
+      "format": "cloze",
+      "word": "strange",
+      "ipa": "/streɪndʒ/",
+      "pos": "adjective",
+      "vi": "lạ",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0816/strange.png",
+      "img": "",
+      "desc": "Look at that house shaped like a giant boot — it is a very ______ house!",
+      "promptB1": "The Crazy House in Da Lat is famous for its ______ rooms and winding stairs.",
+      "hintNuance": "Unusual or surprising in appearance.",
+      "examples": [
+        "This is a strange house.",
+        "Draw your own strange house for the project.",
+        "There is a strange lamp shaped like a mushroom in his bedroom."
+      ],
+      "note": "Phát âm /streɪndʒ/ (âm 'a' đọc /eɪ/)."
+    },
+    {
+      "id": "lgh_60",
+      "format": "cloze",
+      "word": "decorate",
+      "ipa": "/ˈdekəreɪt/",
+      "pos": "verb",
+      "vi": "trang trí",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/294670602-758327555290075-7713143080675326312-n.jpg",
+      "img": "",
+      "desc": "They ______ the wedding car with ribbons and colorful flowers.",
+      "promptB1": "Before a celebration, people ______ rooms or cars with ribbons and flowers.",
+      "hintNuance": "To make a room or object look prettier by adding nice things.",
+      "examples": [
+        "They decorate the wedding car with ribbons and flowers.",
+        "I decorate my bedroom wall with posters.",
+        "We love to decorate our house with bright lanterns during holidays."
+      ],
+      "note": "Trọng âm rơi vào âm tiết đầu: /ˈdekəreɪt/."
+    },
+    {
+      "id": "lgh_61",
+      "format": "cloze",
+      "word": "furniture",
+      "ipa": "/ˈfɜːnɪtʃə(r)/",
+      "pos": "noun (uncountable)",
+      "vi": "nội thất",
+      "imageUrl": "https://img.loigiaihay.com/picture/2022/0722/61furniture.jpg",
+      "img": "furniture",
+      "desc": "Tables, chairs, sofas, and wardrobes are all kinds of ______. (uncountable noun)",
+      "promptB1": "There isn't much ______ in my room, so it always feels spacious and neat.",
+      "hintNuance": "Uncountable collective noun for tables, beds, chairs, and sofas.",
+      "examples": [
+        "They have a lot of antique furniture.",
+        "There is some new wooden furniture in our living room.",
+        "We went to the department store to buy modern furniture for our flat."
+      ],
+      "note": "Danh từ KHÔNG đếm được — KHÔNG thêm 's' và luôn đi với 'There is'."
+    },
+    {
+      "id": "lgh_62",
+      "format": "cloze",
+      "word": "messy",
+      "ipa": "/ˈmesi/",
+      "pos": "adjective",
+      "vi": "lộn xộn, bừa bộn",
+      "imageUrl": "",
+      "img": "messy",
+      "desc": "Lan’s room is very ______ because she never cleans up her books and toys.",
+      "promptB1": "After tidying, your desk is neat; before tidying, it looks really ______.",
+      "hintNuance": "Untidy, with clothes and toys scattered everywhere (opposite of 'tidy').",
+      "examples": [
+        "My bedroom is messy.",
+        "Lan's room is very messy because she never cleans up her books and toys.",
+        "Whenever my study desk gets messy, I put my books back on the bookshelf."
+      ],
+      "note": "2 chữ 's' ('messy', không viết 'mesy')."
+    }
+  ]
+}

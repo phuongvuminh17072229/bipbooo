@@ -1,0 +1,31 @@
+{
+  "note": "Mẫu ngân hàng câu hỏi để nhóm tự bổ sung >100 câu kèm link ảnh Google Image hoặc ảnh tự tải lên (imageUrl). Mở Ctrl+Shift+B trên web để nạp trực tiếp file JSON này!",
+  "stage1": [
+    {
+      "id": "custom_v1",
+      "format": "mcq",
+      "word": "washing machine",
+      "ipa": "/ˈwɒʃɪŋ məʃiːn/",
+      "pos": "noun",
+      "vi": "máy giặt",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Washing_machine_icon.svg/512px-Washing_machine_icon.svg.png",
+      "desc": "An electric machine in the bathroom that washes dirty clothes.",
+      "promptB1": "Compare: A dishwasher cleans plates, whereas a ______ cleans dirty clothes.",
+      "options": [
+        "washing machine",
+        "dishwasher",
+        "fridge",
+        "cupboard"
+      ],
+      "hintNuance": "Used for laundry, not for dishes.",
+      "examples": [
+        "There is a washing machine in the bathroom.",
+        "My mom puts dirty uniforms into the washing machine.",
+        "Although our bathroom is small, there is a modern washing machine next to the sink."
+      ],
+      "note": "Phân biệt với 'dishwasher' (máy rửa bát)."
+    }
+  ],
+  "stage2": [],
+  "stage3": []
+}

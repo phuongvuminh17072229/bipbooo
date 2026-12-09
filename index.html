@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BipBo Island Quest — Tiếng Anh 6 Global Success</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="antialiased selection:bg-yellow-300 selection:text-slate-900">
+
+  <!-- ======================================================================= -->
+  <!-- VIEW 1: FULL-SCREEN 3D TROPICAL ARCHIPELAGO MAP (UNIT 1 -> UNIT 12)     -->
+  <!-- ======================================================================= -->
+  <main id="view-map" class="fixed inset-0 w-screen h-screen overflow-hidden select-none">
+    <div class="map-stage-cover">
+      <img src="./assets/island-map.jpg" alt="Bản đồ quần đảo 12 trạm Global Success 6" class="w-full h-full object-cover block" />
+      <svg viewBox="0 0 1000 562" class="absolute inset-0 w-full h-full pointer-events-none z-10" fill="none">
+        <path d="M 190 355 Q 250 245 360 202 Q 410 218 452 232 Q 470 185 492 135 Q 535 170 572 212 Q 635 182 690 168 Q 748 188 790 225 Q 815 268 820 310 Q 795 352 760 382 Q 715 412 662 428 Q 610 465 558 492 Q 420 468 292 418" stroke="rgba(255,255,255,0.88)" stroke-width="6" stroke-dasharray="12 12" stroke-linecap="round" />
+      </svg>
+      <div id="island-pins-layer" class="absolute inset-0 z-20"></div>
+    </div>
+
+    <!-- TOP GAME HUD (MAP VIEW) -->
+    <div class="fixed top-3 left-3 right-3 sm:top-4 sm:left-4 sm:right-4 z-30 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
+      <div class="flex items-center gap-2 pointer-events-auto flex-wrap">
+        <button id="btn-map-profile" class="game-pill pl-1.5 pr-4 py-1.5 flex items-center gap-2.5 hover:brightness-95 transition" title="Đổi tên, trình độ & xem hướng dẫn">
+          <img id="hud-robot-img" src="./assets/bipbo-glitch.jpg" alt="BipBo" class="w-10 h-10 rounded-full border-2 border-slate-800 object-cover bg-sky-100 shrink-0" />
+          <div class="text-left">
+            <div class="flex items-center gap-1.5">
+              <span id="hud-student-name" class="font-cartoon font-bold text-sm sm:text-base text-slate-900 leading-none">Bạn nhỏ</span>
+              <span id="hud-level-badge" class="px-2 py-0.5 rounded-full bg-emerald-300 border border-slate-800 text-[10px] font-black text-slate-900">Basic</span>
+            </div>
+            <div class="flex items-center gap-2 mt-1">
+              <div class="w-20 sm:w-24 h-2 bg-slate-200 rounded-full border border-slate-800 overflow-hidden">
+                <div id="hud-memory-bar" class="h-full bg-emerald-400 candy-bar" style="width: 0%"></div>
+              </div>
+              <span id="hud-memory-pct" class="text-[10px] font-black text-emerald-700">0%</span>
+            </div>
+          </div>
+        </button>
+
+        <button id="btn-map-guide" class="comic-btn bg-sky-200/95 hover:bg-sky-300 px-3.5 h-10 rounded-full font-extrabold text-xs text-slate-900 flex items-center gap-1.5">
+          <span>📘</span><span class="hidden sm:inline">Mục tiêu & Hướng dẫn</span>
+        </button>
+      </div>
+
+      <div class="flex items-center gap-2 pointer-events-auto flex-wrap">
+        <div class="game-pill px-3.5 py-1.5 bg-yellow-200/95 font-cartoon font-bold text-sm text-slate-900 flex items-center gap-1.5" title="Điểm Sao (XP)">
+          <span>⭐</span><span id="hud-xp-map">0 XP</span>
+        </div>
+        <div class="game-pill px-3.5 py-1.5 bg-orange-200/95 font-cartoon font-bold text-sm text-orange-950 flex items-center gap-1" title="Chuỗi đúng liên tiếp">
+          <span>🔥</span><span id="hud-streak-map">0</span>
+        </div>
+        <button id="btn-bgm-map" class="comic-btn bg-pink-200/95 hover:bg-pink-300 px-3 h-10 rounded-full font-extrabold text-xs text-slate-900 flex items-center gap-1.5">
+          <i data-lucide="music" class="w-4 h-4"></i>
+          <span id="bgm-map-label" class="hidden sm:inline">Lo-fi: Tắt</span>
+        </button>
+        <button id="btn-sound" class="comic-btn bg-white/95 hover:bg-sky-100 w-10 h-10 rounded-full flex items-center justify-center text-slate-800" title="Bật/tắt hiệu ứng âm thanh">
+          <i data-lucide="volume-2" class="w-4 h-4"></i>
+        </button>
+        <button id="btn-reset-progress" class="comic-btn bg-white/95 hover:bg-rose-100 w-10 h-10 rounded-full flex items-center justify-center text-sm" title="Làm mới tiến độ">🔄</button>
+      </div>
+    </div>
+
+    <!-- FLOATING BOTTOM CTA -->
+    <div class="fixed bottom-4 sm:bottom-6 left-1/2 -translate-x-1/2 z-30">
+      <button id="btn-enter-unit2" class="comic-btn bg-gradient-to-b from-purple-500 to-purple-700 hover:brightness-110 text-white font-cartoon font-bold text-sm sm:text-lg px-6 sm:px-8 py-3 rounded-full flex items-center gap-2.5 shadow-[0_6px_0_#3b0764,0_12px_28px_rgba(15,23,42,0.45)] border-3 border-white whitespace-nowrap">
+        <i data-lucide="play" class="w-5 h-5 fill-yellow-300 text-yellow-300"></i>
+        <span>Vào Đảo 2: Unit 2 — My House</span>
+      </button>
+    </div>
+  </main>
+
+  <!-- ======================================================================= -->
+  <!-- VIEW 2: FULL-SCREEN GAME HUD + CHAT-CENTRIC WORKSPACE                   -->
+  <!-- ======================================================================= -->
+  <main id="view-unit" class="hidden fixed inset-0 w-screen h-screen flex flex-col bg-gradient-to-b from-sky-100 via-indigo-50/70 to-amber-50/70 overflow-hidden">
+
+    <!-- TOP GAME HUD BAR -->
+    <header class="shrink-0 px-3 sm:px-5 py-2.5 bg-white/95 backdrop-blur-md border-b-2 border-slate-800/15 shadow-sm z-20">
+      <div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2 flex-wrap">
+          <button id="btn-back-map" class="comic-btn bg-amber-300 hover:bg-amber-200 px-3 py-1.5 rounded-full font-extrabold text-xs text-slate-900 flex items-center gap-1">
+            <i data-lucide="map" class="w-3.5 h-3.5"></i><span class="hidden sm:inline">Bản đồ</span>
+          </button>
+
+          <button id="btn-unit-profile" class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 hover:bg-slate-200 border-2 border-slate-800/80 transition" title="Đổi tên học sinh / trình độ">
+            <span class="text-sm">🧑‍🎓</span>
+            <span id="unit-student-name" class="font-cartoon font-bold text-xs sm:text-sm text-slate-900">Bạn nhỏ</span>
+            <span id="unit-level-badge" class="px-2 py-0.5 rounded-full bg-emerald-300 border border-slate-800 text-[10px] font-black text-slate-900">Basic</span>
+          </button>
+
+          <div class="relative flex items-center gap-1.5">
+            <div class="px-3 py-1 rounded-full bg-yellow-200 border-2 border-slate-800 font-cartoon font-bold text-xs sm:text-sm text-slate-900 flex items-center gap-1">
+              <span>⭐</span><span id="hud-xp-unit">0 XP</span>
+            </div>
+            <div id="streak-pill-unit" class="px-3 py-1 rounded-full bg-orange-200 border-2 border-slate-800 font-cartoon font-bold text-xs sm:text-sm text-orange-950 flex items-center gap-1 transition-transform">
+              <span>🔥</span><span id="hud-streak-unit">0</span>
+            </div>
+            <span id="xp-pop-badge" class="hidden absolute -top-2 left-4 font-cartoon font-black text-sm text-amber-600 pointer-events-none">+10 ⭐</span>
+          </div>
+        </div>
+
+        <!-- Stage Tabs: Knowledge Summary (Stage 0) -> Stage 1 -> Stage 2 -> Stage 3 -->
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <div class="flex items-center bg-slate-100 p-1 rounded-full border-2 border-slate-800/80 gap-0.5">
+            <button data-stage="0" class="stage-tab px-2.5 py-1 rounded-full text-xs font-extrabold flex items-center gap-1 bg-amber-300 text-slate-900 transition">
+              <span class="stage-check-0">📚</span><span>Tổng hợp</span>
+            </button>
+            <button data-stage="1" class="stage-tab px-2.5 py-1 rounded-full text-xs font-extrabold flex items-center gap-1 text-slate-700 hover:bg-white transition">
+              <span class="stage-check-1">🔍</span><span>Chặng 1</span>
+            </button>
+            <button data-stage="2" class="stage-tab px-2.5 py-1 rounded-full text-xs font-extrabold flex items-center gap-1 text-slate-700 hover:bg-white transition">
+              <span class="stage-check-2">🔧</span><span>Chặng 2</span>
+            </button>
+            <button data-stage="3" class="stage-tab px-2.5 py-1 rounded-full text-xs font-extrabold flex items-center gap-1 text-slate-700 hover:bg-white transition">
+              <span class="stage-check-3">✍️</span><span>Chặng 3</span>
+            </button>
+          </div>
+
+          <button id="btn-replay-stage" class="comic-btn bg-amber-300 hover:bg-amber-200 px-3 py-1.5 rounded-full text-xs font-extrabold text-slate-900" title="Tạo bộ 10 câu hỏi mới cho chặng này">
+            🎲 Đề mới
+          </button>
+
+          <button id="btn-bgm-unit" class="comic-btn bg-pink-200 hover:bg-pink-300 px-2.5 py-1.5 rounded-full text-xs font-extrabold text-slate-900 flex items-center gap-1">
+            <i data-lucide="music" class="w-3.5 h-3.5"></i>
+            <span id="bgm-unit-label" class="hidden md:inline">Lo-fi: Tắt</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Thin Progress Bar -->
+      <div class="max-w-5xl mx-auto mt-2 flex items-center gap-3">
+        <span id="stage-progress-label" class="text-[11px] font-extrabold text-slate-600 whitespace-nowrap">Unit 2: My House • Câu 1/10</span>
+        <div class="flex-1 h-2.5 bg-slate-200 rounded-full overflow-hidden">
+          <div id="stage-progress-bar" class="h-full bg-purple-500 candy-bar rounded-full" style="width: 10%"></div>
+        </div>
+        <span id="chat-mode-badge" class="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-purple-100 text-purple-800 border border-purple-300">Gemini AI</span>
+        <span id="firestore-badge" class="hidden sm:inline-block text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">💾 Sync</span>
+      </div>
+    </header>
+
+    <!-- TUTOR MODE BANNER -->
+    <div id="tutor-mode-banner" class="hidden shrink-0 px-4 py-2 bg-gradient-to-r from-violet-600 to-indigo-600 text-white">
+      <div class="max-w-4xl mx-auto flex items-center justify-between gap-2 flex-wrap">
+        <div class="flex items-center gap-2 text-xs sm:text-sm font-bold">
+          <span>🧑‍🏫</span>
+          <span><strong>Chế độ Hỏi Gia Sư đang bật:</strong> Em hỏi thoải mái về từ/câu hiện tại (không bị chấm sai chính tả, không bị nhảy câu!).</span>
+        </div>
+        <button id="btn-exit-tutor-mode" class="px-3 py-1 rounded-full bg-yellow-300 hover:bg-yellow-200 text-slate-900 font-extrabold text-xs border border-slate-900 shrink-0">
+          ⬅️ Quay lại làm bài
+        </button>
+      </div>
+    </div>
+
+    <!-- KNOWLEDGE SUMMARY HUB (STAGE 0 — BEFORE STAGE 1) -->
+    <section id="knowledge-hub-view" class="hidden flex-1 min-h-0 overflow-y-auto chat-scroll">
+      <div class="max-w-5xl mx-auto px-3 sm:px-6 py-4 sm:py-5 space-y-4 pb-10">
+        <!-- Hero Banner -->
+        <div class="p-4 sm:p-5 rounded-3xl bg-gradient-to-r from-amber-100 via-sky-100 to-emerald-100 border-3 border-slate-800 shadow-[0_5px_0_#1e293b] flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div class="flex items-center gap-3.5">
+            <img src="./assets/bipbo-happy.jpg" alt="BipBo" class="w-14 h-14 sm:w-16 sm:h-16 rounded-full border-3 border-slate-800 bg-white object-cover shrink-0 shadow-sm" />
+            <div class="space-y-1">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="px-2.5 py-0.5 rounded-full bg-amber-300 border border-slate-800 text-[10px] sm:text-xs font-black text-slate-900">TRƯỚC KHI VÀO CHẶNG 1</span>
+                <span id="kb-reviewed-pill" class="px-2.5 py-0.5 rounded-full bg-white border border-slate-800 text-[10px] sm:text-xs font-extrabold text-emerald-700">✓ Đã ôn: 0/62 từ</span>
+              </div>
+              <h2 class="font-cartoon text-xl sm:text-2xl font-bold text-slate-900 leading-tight">📚 Tổng hợp Từ vựng Unit 2: My House</h2>
+              <p class="text-xs sm:text-sm font-bold text-slate-700">Nghe phát âm chuẩn, xem ảnh minh họa và ôn nhanh các nhóm từ vựng trước khi chinh phục Chặng 1 nhé!</p>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 shrink-0 w-full md:w-auto">
+            <div class="flex items-center bg-white/90 p-1 rounded-full border-2 border-slate-800 text-xs font-extrabold">
+              <button type="button" data-kb-level="Basic" class="kb-level-btn px-3 py-1 rounded-full transition">🌱 Basic (62)</button>
+              <button type="button" data-kb-level="Advanced" class="kb-level-btn px-3 py-1 rounded-full transition">🚀 Advanced (24)</button>
+            </div>
+            <button type="button" id="btn-kb-start-stage1-top" class="comic-btn bg-emerald-400 hover:bg-emerald-300 px-4 py-2 rounded-full font-cartoon font-bold text-sm text-slate-900 flex items-center gap-1.5 ml-auto md:ml-0">
+              <span>🚀 Vào Chặng 1</span><span>→</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Search & Category Filter Bar -->
+        <div class="p-3 sm:p-4 rounded-2xl bg-white/95 border-2 border-slate-800/80 shadow-sm space-y-3">
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
+            <div class="relative flex-1">
+              <input id="kb-search-input" type="text" autocomplete="off" placeholder="🔍 Tìm nhanh từ tiếng Anh hoặc nghĩa tiếng Việt (ví dụ: kitchen, bếp, behind...)" class="w-full px-4 py-2 rounded-full border-2 border-slate-800 bg-slate-50 focus:bg-white focus:outline-none focus:ring-4 focus:ring-sky-200 font-bold text-xs sm:text-sm text-slate-900" />
+            </div>
+            <span id="kb-count-label" class="text-xs font-extrabold text-slate-600 px-2 whitespace-nowrap">Đang hiện 62 từ</span>
+          </div>
+          <div id="kb-category-chips" class="flex flex-wrap gap-1.5"></div>
+        </div>
+
+        <!-- Visual Spotlight: 5 Prepositions of Place (Shown in Basic when All or Prep selected) -->
+        <div id="kb-prep-spotlight" class="hidden p-4 rounded-3xl bg-gradient-to-br from-sky-50 to-indigo-50 border-2 border-sky-400 shadow-sm space-y-3">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <div>
+              <h3 class="font-cartoon text-base sm:text-lg font-bold text-sky-950">📍 5 Giới từ chỉ vị trí hay gặp nhất (Prepositions of Place)</h3>
+              <p class="text-xs font-bold text-slate-600">Nhìn kỹ vị trí trong ảnh thật và bấm loa để nhớ mặt chữ + cách đọc nhé!</p>
+            </div>
+          </div>
+          <div id="kb-prep-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5"></div>
+        </div>
+
+        <!-- Main Vocabulary Cards Grid -->
+        <div id="kb-vocab-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5"></div>
+
+        <!-- Bottom CTA Strip -->
+        <div class="p-4 rounded-3xl bg-white border-2 border-slate-800 shadow-[0_4px_0_#1e293b] flex flex-col sm:flex-row items-center justify-between gap-3">
+          <div class="text-xs sm:text-sm font-bold text-slate-700 text-center sm:text-left">
+            💡 <strong>Mẹo nhỏ:</strong> Em không cần thuộc hết 100% ngay lập tức — hãy vào <strong>Chặng 1</strong> để vừa điền từ vừa nhớ cực lâu cùng BipBo nhé!
+          </div>
+          <button type="button" id="btn-kb-start-stage1-bottom" class="comic-btn bg-emerald-400 hover:bg-emerald-300 px-5 py-2.5 rounded-full font-cartoon font-bold text-sm sm:text-base text-slate-900 shrink-0">
+            🚀 Sẵn sàng — Vào Chặng 1 ngay! →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CENTERED CHAT-CENTRIC STREAM (STAGES 1, 2, 3) -->
+    <section id="chat-workspace" class="flex-1 min-h-0 flex flex-col max-w-4xl w-full mx-auto">
+      <div id="chat-messages" class="flex-1 overflow-y-auto px-3 sm:px-6 py-4 space-y-4 chat-scroll"></div>
+
+      <form id="chat-form" class="shrink-0 px-3 sm:px-6 py-3 bg-white/95 backdrop-blur-md border-t-2 border-slate-800/15 flex items-center gap-2.5 sm:rounded-t-3xl shadow-[0_-4px_20px_rgba(15,23,42,0.06)]">
+        <input id="chat-input" type="text" autocomplete="off" placeholder="Nhập đáp án của em vào đây..." class="flex-1 px-4 py-2.5 rounded-full border-2 border-slate-800 bg-slate-50 focus:bg-white focus:outline-none focus:ring-4 focus:ring-purple-200 font-bold text-sm sm:text-base text-slate-900" />
+        <button type="submit" id="btn-chat-send" class="comic-btn bg-emerald-400 hover:bg-emerald-300 text-slate-900 font-cartoon font-bold px-5 py-2.5 rounded-full flex items-center gap-1.5 shrink-0">
+          <span>Gửi</span><i data-lucide="send" class="w-4 h-4"></i>
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <!-- MODAL: INTERACTIVE 4-STEP ONBOARDING GUIDE + BASIC / ADVANCED PICKER -->
+  <div id="modal-level" class="hidden fixed inset-0 z-50 bg-slate-900/65 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-xl bg-white rounded-3xl border-3 border-slate-800 shadow-[0_8px_0_#1e293b] p-5 sm:p-6 max-h-[92vh] overflow-y-auto pop-in space-y-4">
+      <!-- Header + Step Dots -->
+      <div class="flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <img src="./assets/bipbo-happy.jpg" alt="BipBo" class="w-14 h-14 rounded-full border-3 border-slate-800 bg-yellow-100 object-cover shrink-0" />
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-300 border border-slate-800 text-[10px] font-black text-slate-900 mb-0.5">TIẾNG ANH 6</span>
+            <h3 class="font-cartoon text-lg sm:text-xl font-bold text-slate-900 leading-tight">Hướng dẫn &amp; Bắt đầu hành trình</h3>
+          </div>
+        </div>
+        <div id="tour-dots" class="flex items-center gap-1.5 shrink-0">
+          <span data-dot="0" class="w-3 h-3 rounded-full bg-purple-600 border border-slate-800 transition"></span>
+          <span data-dot="1" class="w-2.5 h-2.5 rounded-full bg-slate-200 border border-slate-400 transition"></span>
+          <span data-dot="2" class="w-2.5 h-2.5 rounded-full bg-slate-200 border border-slate-400 transition"></span>
+          <span data-dot="3" class="w-2.5 h-2.5 rounded-full bg-slate-200 border border-slate-400 transition"></span>
+        </div>
+      </div>
+
+      <!-- STEP 1/4: Map & 3 Stages -->
+      <div data-tour-step="0" class="space-y-3">
+        <div class="p-4 rounded-2xl bg-sky-50 border-2 border-sky-300 space-y-2">
+          <div class="inline-block px-2.5 py-0.5 rounded-full bg-sky-200 border border-slate-800 text-[11px] font-black text-slate-900">BƯỚC 1/4 • BẢN ĐỒ &amp; LỘ TRÌNH HỌC</div>
+          <h4 class="font-cartoon text-lg font-bold text-slate-900">🏝️ Lộ trình 12 Đảo — Hiện mở Đảo 2: My House</h4>
+          <p class="text-xs sm:text-sm font-bold text-slate-700 leading-relaxed">Bấm vào <strong>Đảo 2</strong> trên bản đồ để ôn nhanh bộ từ vựng trước khi giúp Robot BipBo sửa chip ký ức qua 3 chặng luyện tập:</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-xs font-extrabold">
+            <div class="p-2.5 rounded-xl bg-amber-50 border border-amber-300 text-slate-800">📚 <strong>Tổng hợp kiến thức</strong><br><span class="font-bold text-slate-600">Ôn từ vựng, ảnh thật &amp; phát âm trước Chặng 1</span></div>
+            <div class="p-2.5 rounded-xl bg-white border border-sky-200 text-slate-800">🔍 <strong>Chặng 1</strong><br><span class="font-bold text-slate-600">Điền từ (Fill in the blank) kèm ảnh</span></div>
+            <div class="p-2.5 rounded-xl bg-white border border-rose-200 text-slate-800">🔧 <strong>Chặng 2</strong><br><span class="font-bold text-slate-600">Tìm &amp; sửa lỗi từ vựng / chính tả</span></div>
+            <div class="p-2.5 rounded-xl bg-white border border-violet-200 text-slate-800">✍️ <strong>Chặng 3</strong><br><span class="font-bold text-slate-600">Tự đặt câu cá nhân với từ mới</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 2/4: Game HUD & Rewards -->
+      <div data-tour-step="1" class="hidden space-y-3">
+        <div class="p-4 rounded-2xl bg-amber-50 border-2 border-amber-300 space-y-2">
+          <div class="inline-block px-2.5 py-0.5 rounded-full bg-amber-300 border border-slate-800 text-[11px] font-black text-slate-900">BƯỚC 2/4 • THANH TRẠNG THÁI GAME HUD</div>
+          <h4 class="font-cartoon text-lg font-bold text-slate-900">⭐ Sưu tầm Sao (XP) &amp; Chuỗi đúng (Streak)</h4>
+          <ul class="text-xs sm:text-sm font-bold text-slate-700 space-y-1.5 leading-relaxed">
+            <li>• <strong>Huy hiệu trình độ:</strong> Nhấn trực tiếp vào nhãn <strong>Basic / Advanced</strong> trên góc trái bất cứ lúc nào để đổi trình độ hoặc xem lại hướng dẫn.</li>
+            <li>• <strong>⭐ Sao (XP):</strong> Cộng điểm khi trả lời đúng, tự sửa lỗi chính tả và đặt câu cá nhân.</li>
+            <li>• <strong>🔥 Chuỗi đúng (Streak):</strong> Trả lời đúng liên tiếp để kích hoạt pháo giấy chúc mừng!</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- STEP 3/4: Smart Scaffolding, Word Card & Tutor Mode -->
+      <div data-tour-step="2" class="hidden space-y-3">
+        <div class="p-4 rounded-2xl bg-emerald-50 border-2 border-emerald-300 space-y-2">
+          <div class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-300 border border-slate-800 text-[11px] font-black text-slate-900">BƯỚC 3/4 • GỢI Ý 3 CẤP &amp; HỎI GIA SƯ</div>
+          <h4 class="font-cartoon text-lg font-bold text-slate-900">💡 Bí kíp ghi nhớ từ nhanh &amp; chuẩn</h4>
+          <ul class="text-xs sm:text-sm font-bold text-slate-700 space-y-1.5 leading-relaxed">
+            <li>• <strong>💡 Gợi ý 3 cấp ở Chặng 1:</strong> Ảnh đi kèm ngay câu hỏi → Gợi ý 1: <em>Nghĩa Tiếng Việt</em> → Gợi ý 2: <em>Chữ cái đầu mỗi từ</em> → Gợi ý 3: <em>Mở thêm chữ cái</em>.</li>
+            <li>• <strong>🔊 Thẻ từ &amp; Phát âm:</strong> Tự động mở sau khi em điền đúng từ, kèm 2 nút <strong>Nghe</strong> và <strong>Nghe chậm (0.55x)</strong>.</li>
+            <li>• <strong>🧑‍🏫 Hỏi gia sư:</strong> Bấm nút này trước khi gõ câu hỏi (ví dụ: <em>"từ này dùng sao ạ?"</em>) để BipBo giải đáp mà không chấm sai chính tả.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- STEP 4/4: Name + Basic / Advanced Picker -->
+      <div data-tour-step="3" class="hidden space-y-3.5">
+        <div class="inline-block px-2.5 py-0.5 rounded-full bg-purple-200 border border-slate-800 text-[11px] font-black text-slate-900">BƯỚC 4/4 • CHỌN TRÌNH ĐỘ &amp; BẮT ĐẦU</div>
+
+        <div>
+          <label class="block text-xs font-extrabold text-slate-700 mb-1">Tên học sinh (hiện trên Game HUD)</label>
+          <input id="inp-student-name" type="text" maxlength="24" placeholder="Ví dụ: Minh Anh, Gia Huy..." class="w-full px-4 py-2 rounded-2xl border-2 border-slate-800 bg-slate-50 focus:bg-white font-bold text-sm text-slate-900" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <button type="button" data-pick-level="Basic" class="comic-btn text-left p-3.5 rounded-2xl bg-emerald-100 hover:bg-emerald-200 space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-cartoon text-lg font-bold text-emerald-900">🌱 Basic</span>
+              <span class="text-[10px] font-black px-2 py-0.5 rounded-full bg-white border border-slate-800">Chuẩn SGK</span>
+            </div>
+            <p class="text-xs font-bold text-slate-700 leading-snug">Tập trung 62 từ vựng cơ bản trong SGK Tiếng Anh 6 (file JSON) kèm ảnh minh họa.</p>
+          </button>
+
+          <button type="button" data-pick-level="Advanced" class="comic-btn text-left p-3.5 rounded-2xl bg-sky-100 hover:bg-sky-200 space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-cartoon text-lg font-bold text-sky-900">🚀 Advanced</span>
+              <span class="text-[10px] font-black px-2 py-0.5 rounded-full bg-white border border-slate-800">Mở rộng</span>
+            </div>
+            <p class="text-xs font-bold text-slate-700 leading-snug">Cung cấp &amp; luyện tập 24 từ vựng mở rộng cùng chủ đề <em>My House</em> (balcony, attic, fireplace, vacuum cleaner...).</p>
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t-2 border-slate-100 text-xs font-extrabold text-slate-700">
+          <label class="flex items-center gap-1.5 cursor-pointer"><input id="chk-shuffle" type="checkbox" checked class="accent-purple-600" /><span>🎲 Trộn câu hỏi</span></label>
+          <label class="flex items-center gap-1.5 cursor-pointer"><input id="chk-start-lofi" type="checkbox" checked class="accent-pink-500" /><span>🎵 Nhạc Lo-fi</span></label>
+          <button type="button" id="btn-close-level-modal" class="text-slate-500 hover:text-slate-800 underline">Đóng</button>
+        </div>
+      </div>
+
+      <!-- Wizard Navigation Footer -->
+      <div id="tour-nav" class="flex items-center justify-between pt-2 border-t-2 border-slate-100">
+        <button type="button" id="btn-tour-prev" class="hidden px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 border border-slate-800 text-xs font-extrabold text-slate-800">← Quay lại</button>
+        <button type="button" id="btn-tour-skip" class="text-xs font-extrabold text-slate-500 hover:text-slate-800 underline">Bỏ qua → Chọn trình độ</button>
+        <button type="button" id="btn-tour-next" class="comic-btn px-4 py-1.5 rounded-full bg-purple-500 hover:bg-purple-400 text-xs sm:text-sm font-cartoon font-bold text-white">Tiếp theo →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: UNIT 2 OBJECTIVES & CONCISE GRAMMAR SUMMARY -->
+  <div id="modal-summary" class="hidden fixed inset-0 z-50 bg-slate-900/65 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-lg bg-white rounded-3xl border-3 border-slate-800 shadow-[0_8px_0_#1e293b] p-5 sm:p-6 max-h-[88vh] overflow-y-auto pop-in space-y-3.5">
+      <div class="flex items-center justify-between">
+        <h3 class="font-cartoon text-xl font-bold text-slate-900">📘 Mục tiêu & Tóm tắt Unit 2: My House</h3>
+        <button id="btn-close-summary" class="comic-btn bg-slate-100 p-2 rounded-full"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <div class="p-3 rounded-2xl bg-emerald-50 border border-emerald-300 text-xs sm:text-sm font-bold text-slate-800 space-y-1">
+        <div class="font-black text-emerald-900">🎯 Mục tiêu từ vựng Unit 2:</div>
+        <div>• Ghi nhớ mặt chữ, phát âm chuẩn (IPA) và nghĩa tiếng Việt của <strong>62 từ Basic</strong> (chuẩn SGK) và <strong>24 từ Advanced</strong> chủ đề <em>My House</em>.</div>
+        <div>• Nhận diện chính xác <strong>5 giới từ chỉ vị trí</strong> qua ảnh thật: <code>on</code>, <code>under</code>, <code>behind</code>, <code>in front of</code>, <code>between</code>.</div>
+        <div>• Soát lỗi chính tả/từ vựng ở Chặng 2 và tự đặt câu cá nhân ở Chặng 3.</div>
+      </div>
+      <div class="p-3 rounded-2xl bg-amber-50 border border-amber-300 text-xs font-bold text-slate-800 space-y-1.5">
+        <div class="font-black text-amber-900">📚 Các nhóm từ vựng trọng tâm:</div>
+        <div><strong>1. Nhà &amp; Phòng:</strong> <code>house, townhouse, flat, living room, bedroom, kitchen, bathroom, hall...</code></div>
+        <div><strong>2. Đồ đạc &amp; Gia dụng:</strong> <code>furniture, sofa, fridge, dishwasher, wardrobe, bookshelf, chest of drawers, sink, lamp...</code></div>
+        <div><strong>3. Giới từ chỉ vị trí:</strong> <code>on</code> (ở trên), <code>under</code> (ở dưới), <code>behind</code> (phía sau), <code>in front of</code> (phía trước), <code>between</code> (ở giữa 2 vật).</div>
+      </div>
+      <div class="flex items-center justify-end gap-2">
+        <button id="btn-ok-summary" class="comic-btn bg-emerald-400 hover:bg-emerald-300 px-5 py-2 rounded-full font-cartoon font-bold text-sm text-slate-900">📚 Mở Tổng hợp kiến thức →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HIDDEN TEACHER CONFIG MODAL (Ctrl + Shift + B) — Gemini Proxy + Firestore + Custom Question Bank JSON Import -->
+  <div id="modal-config" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-lg bg-white rounded-3xl border-3 border-slate-800 shadow-[0_8px_0_#1e293b] p-5 sm:p-6 max-h-[90vh] overflow-y-auto pop-in space-y-3.5">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 class="font-cartoon text-xl font-bold text-slate-900">⚙️ Cài đặt Giáo viên (Ctrl+Shift+B)</h3>
+          <p class="text-xs font-bold text-slate-500">Gemini AI Proxy • Firestore • Nạp ngân hàng câu hỏi JSON (kèm link ảnh thật)</p>
+        </div>
+        <button id="btn-close-config" class="comic-btn bg-slate-100 p-2 rounded-full"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+      <div class="space-y-2.5 text-xs">
+        <div>
+          <label class="block font-extrabold text-slate-800 mb-1">Gemini Proxy Endpoint</label>
+          <input id="cfg-endpoint" type="url" class="w-full px-3 py-2 rounded-xl border-2 border-slate-800 bg-white font-semibold" />
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="block font-extrabold text-slate-800 mb-1">Model</label>
+            <input id="cfg-model" type="text" class="w-full px-3 py-2 rounded-xl border-2 border-slate-800 bg-white font-semibold" />
+          </div>
+          <div>
+            <label class="block font-extrabold text-slate-800 mb-1">Firestore Project ID</label>
+            <input id="cfg-fb-project" type="text" placeholder="my-bipbo-app" class="w-full px-3 py-2 rounded-xl border-2 border-slate-800 bg-white font-semibold" />
+          </div>
+        </div>
+        <div>
+          <label class="block font-extrabold text-slate-800 mb-1">Firestore Web API Key</label>
+          <input id="cfg-fb-key" type="password" placeholder="AIza..." class="w-full px-3 py-2 rounded-xl border-2 border-slate-800 bg-white font-semibold" />
+        </div>
+        <div class="p-3 rounded-2xl bg-sky-50 border border-sky-300 space-y-1.5">
+          <div class="font-extrabold text-sky-900">📂 Nạp Ngân hàng câu hỏi JSON tự soạn (hỗ trợ >100 câu + imageUrl Google Image):</div>
+          <input id="inp-import-json" type="file" accept=".json" class="block w-full text-xs font-bold text-slate-700" />
+          <p id="import-json-status" class="text-[11px] font-bold text-slate-600">Mỗi câu có thể thêm trường <code>"imageUrl": "https://..."</code> để dùng ảnh thật thay SVG.</p>
+        </div>
+        <div>
+          <label class="block font-extrabold text-slate-800 mb-1">System Prompt (Teacher BipBo)</label>
+          <textarea id="cfg-prompt" rows="3" class="w-full px-3 py-2 rounded-xl border-2 border-slate-800 bg-slate-50 font-semibold"></textarea>
+        </div>
+      </div>
+      <div class="flex justify-end gap-2">
+        <button id="btn-cancel-config" class="comic-btn bg-slate-100 px-4 py-2 rounded-full font-extrabold text-xs">Đóng</button>
+        <button id="btn-save-config" class="comic-btn bg-emerald-400 px-5 py-2 rounded-full font-cartoon font-bold text-sm">Lưu cấu hình</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: CONFIRM RESET -->
+  <div id="modal-reset" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-sm bg-white rounded-3xl border-3 border-slate-800 shadow-[0_8px_0_#1e293b] p-5 text-center pop-in">
+      <div class="w-14 h-14 mx-auto mb-3 rounded-full bg-rose-100 border-2 border-slate-800 flex items-center justify-center text-2xl">🔄</div>
+      <h3 class="font-cartoon text-xl font-bold text-slate-900 mb-1">Làm mới tiến độ Unit 2?</h3>
+      <p class="text-sm font-bold text-slate-600 mb-5">Điểm Sao (XP), chuỗi đúng và lịch sử các chặng sẽ quay về ban đầu.</p>
+      <div class="flex justify-center gap-3">
+        <button id="btn-reset-cancel" class="comic-btn bg-slate-100 px-4 py-2 rounded-full font-extrabold text-sm">Để sau</button>
+        <button id="btn-reset-confirm" class="comic-btn bg-rose-400 text-white px-4 py-2 rounded-full font-extrabold text-sm">Làm mới ngay</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-slate-900/95 text-white border-2 border-white/40 rounded-full px-5 py-2.5 text-sm font-extrabold shadow-xl max-w-[92vw] text-center">
+    <span id="toast-text">Thông báo</span>
+  </div>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
